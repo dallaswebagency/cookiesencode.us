@@ -3,7 +3,7 @@
    Delivery: the Google Apps Script web app below sends a branded email to the team and a thank-you email
    to the visitor. If APPS_URL is empty or the request fails, FormSubmit delivers the enquiry instead. */
 (function () {
-  var APPS_URL = '';
+  var APPS_URL = 'https://script.google.com/macros/s/AKfycbwJco-5OVgDcJXLU_KuajAp_-v2D2iOGNpbaxaF732yRrFKK4sMIwdgMWf9_btJV9tqGg/exec';
   var INBOX = 'nc@cookiesencode.us';
   var FALLBACK = 'https://formsubmit.co/ajax/' + INBOX;
   var KEY = 'ce-plan-v1';
