@@ -1802,3 +1802,16 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 }
 @media (max-width: 600px) { .pc-bar { left: 12px; right: 78px; transform: none; animation: none; justify-content: space-between; } .pc-bar__sum { max-width: none; flex: 1; } }
 @media (max-width: 600px) { .pc-on .rv { display: none !important; } }
+/* Home hero: fit the whole hero (headline, CTAs and stats) in one desktop screen */
+@media (min-width: 1025px) {
+  .hero { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; padding-top: calc(134px + clamp(12px, 4vh, 64px)); }
+  .hero > .container { flex: 1; display: flex; flex-direction: column; }
+  .hero__inner { flex: 1; align-content: center; padding-bottom: clamp(20px, 4.5vh, 64px); }
+  .hero .label { font-size: clamp(1.2rem, 2.8vh, 1.9rem); margin-bottom: clamp(6px, 1.4vh, 18px); }
+  .hero h1, .hero h1.hero__title { font-size: min(5.6vw, 8.2vh, 4.75rem); }
+  .hero__text { font-size: clamp(1rem, 2.2vh, 1.2rem); margin: clamp(12px, 2.6vh, 30px) 0 clamp(16px, 3.4vh, 40px); }
+  .hero .stats li { padding-top: clamp(12px, 2.6vh, 30px); padding-bottom: clamp(12px, 3vh, 34px); }
+  .hero .stats b { font-size: min(3.6vw, 5.2vh, 3.2rem); }
+  .hero .stats span { margin-top: clamp(4px, 1vh, 10px); }
+  .hero .tp-badge { bottom: clamp(20px, 6vh, 96px); }
+}
