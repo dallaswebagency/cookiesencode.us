@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 SITE = "https://cookiesencode.us/"
+import hashlib as _h, glob as _g
+VER = _h.md5(b"".join(open(f,"rb").read() for f in sorted(_g.glob("assets/css/*.css")+_g.glob("assets/js/*.js")))).hexdigest()[:8]
 NAV_KEYS = ["home", "services", "pricing", "hire", "agencies", "company", "contact"]
 
 HEAD = """<!DOCTYPE html>
@@ -43,7 +45,7 @@ HEAD = """<!DOCTYPE html>
   <meta name="twitter:image" content="{site}assets/img/og-cover.png">{robots}
   <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
   <link rel="preload" href="{base}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{base}assets/css/main.css">
+  <link rel="stylesheet" href="{base}assets/css/main.css?v={ver}">
   <!-- GA4 / Google Tag Manager: paste the container snippet here when the ID is ready -->
   <script type="application/ld+json">{schema}</script>
 </head>
@@ -118,9 +120,9 @@ def build_page(src):
     footer = (SRC / "partials/footer.html").read_text()
 
     robots = '\n  <meta name="robots" content="noindex, follow">' if meta.get("noindex") else ""
-    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots)
+    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER)
     html += sprite + header + '<main id="main">\n' + body + "</main>\n" + footer
-    html += f'<script src="{base}assets/js/main.js" defer></script>\n<script src="{base}assets/js/chat.js" defer></script>\n</body>\n</html>\n'
+    html += f'<script src="{base}assets/js/main.js?v={VER}" defer></script>\n<script src="{base}assets/js/chat.js?v={VER}" defer></script>\n</body>\n</html>\n'
 
     for key in NAV_KEYS:
         html = html.replace("{{nav:%s}}" % key, 'aria-current="page"' if meta.get("nav") == key else "")
