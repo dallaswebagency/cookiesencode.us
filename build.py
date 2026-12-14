@@ -155,7 +155,13 @@ def write_sitemap():
         pr = "1.0" if not meta["path"] else "0.8" if depth == 1 else "0.7"
         urls.append(f"  <url><loc>{SITE}{meta['path']}</loc><lastmod>{date.today().isoformat()}</lastmod><priority>{pr}</priority></url>")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+    ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
+               "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot", "Bingbot", "Applebot", "Applebot-Extended",
+               "Meta-ExternalAgent", "Meta-ExternalFetcher", "Amazonbot", "DuckAssistBot", "CCBot", "cohere-ai", "MistralAI-User",
+               "YouBot", "Bytespider", "Diffbot"]
+    rules = "# Search engines and AI assistants are welcome to crawl and cite this site\n\nUser-agent: *\nAllow: /\n\n"
+    rules += "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ai_bots)
+    (ROOT / "robots.txt").write_text(rules + f"Sitemap: {SITE}sitemap.xml\n")
     return len(urls)
 
 
