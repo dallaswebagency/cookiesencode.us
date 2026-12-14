@@ -123,6 +123,7 @@
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
       .then(function (r) { if (!r.ok) throw new Error('send failed'); return r.json(); })
       .then(function () {
+        if (window.ceTrack) window.ceTrack('generate_lead', { lead_source: 'chatbot', form_topic: data.service || '' });
         t.remove();
         say('Thank you, ' + esc(data.name.split(' ')[0]) + '! Your enquiry has been sent. Our team will reach out to you within a few hours.', 'bot', true);
         say('We\'ve also emailed a confirmation to ' + esc(data.email) + '. Want to talk sooner? <a href="' + BOOK + '">Book a free consultation</a>.', 'bot', true);

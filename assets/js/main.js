@@ -190,6 +190,7 @@
     let human = true;
     if (form._capCheck) { const r = form._capCheck(); if (r === false) return; if (r === 'bot') human = false; }
     const btn = form.querySelector('button[type=submit]'); btn.disabled = true;
+    if (human && window.ceTrack) window.ceTrack('generate_lead', { lead_source: form.id || form.dataset.lead || 'form', form_topic: (form.querySelector('[name=topic]') || {}).value || '' });
     const url = form.dataset.endpoint;
     if (url && human) {
       const subj = form.querySelector('[name=_subject][data-dynamic]');

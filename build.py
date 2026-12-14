@@ -46,7 +46,14 @@ HEAD = """<!DOCTYPE html>
   <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
   <link rel="preload" href="{base}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{base}assets/css/main.css?v={ver}">
-  <!-- GA4 / Google Tag Manager: paste the container snippet here when the ID is ready -->
+  <script>
+  window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+  gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']}});
+  gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'}});
+  try{{if(localStorage.getItem('ce_consent')==='granted')gtag('consent','update',{{analytics_storage:'granted'}});}}catch(e){{}}
+  gtag('js',new Date());gtag('config','G-3HPVRH7L59');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3HPVRH7L59"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
 <body>
@@ -122,7 +129,7 @@ def build_page(src):
     robots = '\n  <meta name="robots" content="noindex, follow">' if meta.get("noindex") else ""
     html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER)
     html += sprite + header + '<main id="main">\n' + body + "</main>\n" + footer
-    html += f'<script src="{base}assets/js/main.js?v={VER}" defer></script>\n<script src="{base}assets/js/chat.js?v={VER}" defer></script>\n</body>\n</html>\n'
+    html += f'<script src="{base}assets/js/analytics.js?v={VER}" defer></script>\n<script src="{base}assets/js/main.js?v={VER}" defer></script>\n<script src="{base}assets/js/chat.js?v={VER}" defer></script>\n</body>\n</html>\n'
 
     for key in NAV_KEYS:
         html = html.replace("{{nav:%s}}" % key, 'aria-current="page"' if meta.get("nav") == key else "")
