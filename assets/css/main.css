@@ -256,7 +256,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .stats li { padding: 30px 24px 34px; }
 .stats li + li { border-left: 1px solid var(--on-dark-line); }
 .stats b { display: block; font: 600 clamp(2.2rem, 3.6vw, 3.2rem)/1 var(--font-display); letter-spacing: -0.04em; color: var(--white); }
-.stats span { display: block; margin-top: 10px; font-size: .95rem; color: var(--pewter); }
+.stats span { display: block; margin-top: 10px; font-size: .95rem; color: #ACA8A1; }
 .stats li:last-child b { color: var(--pale-champagne); }
 
 /* Problems: boxed cards, problem on top, our fix in a dark footer */
@@ -302,7 +302,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .svc__icon svg { width: 25px; height: 25px; }
 .svc:hover .svc__icon { transform: rotate(-6deg); }
 .svc--lead .svc__icon { background: var(--pale-champagne); color: var(--midnight); }
-.svc__name { font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--deep-champagne); }
+.svc__name { font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #7A6A4C; }
 .svc--lead .svc__name { color: var(--pale-champagne); }
 .svc--gold .svc__name { color: var(--midnight); }
 .svc h3 { font-size: clamp(1.35rem, 1.8vw, 1.6rem); margin: 0 0 12px; }
@@ -568,7 +568,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .footer__line { font: 500 1.5rem/1.2 var(--font-display); color: var(--white); margin: 28px 0 12px; }
 .footer__line span { color: var(--pale-champagne); }
 .footer__brand p { max-width: 34ch; }
-.footer__col h4 { font: 500 .76rem/1.3 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--pale-champagne); margin-bottom: 20px; }
+.footer__col h4, .footer__h { font: 500 .76rem/1.3 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--pale-champagne); margin-bottom: 20px; }
 .footer__col li { margin-bottom: 11px; }
 .footer__col a:hover, .footer__bottom a:hover { color: var(--white); }
 .footer__contact { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--on-dark-line); border-bottom: 1px solid var(--on-dark-line); }
@@ -1480,8 +1480,8 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .tst figcaption { display: inline-flex; align-items: center; gap: 12px; text-align: left; }
 .tst__av { width: 44px; height: 44px; border-radius: 50%; background: var(--midnight); color: var(--pale-champagne); display: grid; place-items: center; font-weight: 600; font-size: .88rem; }
 .tst figcaption b { display: block; }
-.tst figcaption small { color: var(--steel); font-size: .84rem; }
-.tst__more { display: block; margin-top: 22px; font-size: .9rem; color: var(--deep-champagne); font-weight: 500; }
+.tst figcaption small { color: #5B606C; font-size: .84rem; }
+.tst__more { display: block; margin-top: 22px; font-size: .9rem; color: #7A6A4C; font-weight: 500; }
 .tst__more:hover { color: var(--midnight); }
 /* compact hero Trustpilot badge */
 .tp-badge { width: 232px; }
@@ -1508,7 +1508,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .tsr .tp__star, .tsr-sum .tp__star { width: 20px; height: 20px; }
 .tsr .tp__star svg, .tsr-sum .tp__star svg { width: 14px; height: 14px; }
 .tsr .tp__stars, .tsr-sum .tp__stars { display: inline-flex; gap: 2px; }
-.tsr__date { font-size: .85rem; color: var(--steel); }
+.tsr__date { font-size: .85rem; color: #5B606C; }
 .tsr h3 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.35; }
 .tsr p { margin: 0 0 10px; font-size: 1rem; line-height: 1.6; color: #3a4050; }
 .tsr__who { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
@@ -1627,7 +1627,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .pr-card__tag { display: block; font: italic 400 1.25rem/1.2 var(--font-serif); color: var(--deep-champagne); margin-bottom: 6px; }
 .pr-card--pop .pr-card__tag { color: var(--pale-champagne); }
 .pr-card h3 { font-size: 1.6rem; }
-.pr-card header p { margin: 10px 0 0; font-size: .97rem; color: var(--steel); line-height: 1.5; }
+.pr-card header p { margin: 10px 0 0; font-size: .97rem; color: #5B606C; line-height: 1.5; }
 .pr-card--pop header p { color: var(--on-dark-text); }
 .pr-card__price { display: flex; align-items: baseline; gap: 8px; }
 .pr-card__price b { font-size: 3rem; font-weight: 700; letter-spacing: -.04em; line-height: 1; }

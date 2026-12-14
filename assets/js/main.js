@@ -239,3 +239,10 @@
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* Accessibility: give embedded booking iframes a title */
+(function(){
+  var box=document.querySelector('.zcal-inline-widget'); if(!box||!('MutationObserver' in window)) return;
+  var mo=new MutationObserver(function(){ box.querySelectorAll('iframe:not([title])').forEach(function(f){ f.setAttribute('title','Book a call with Nakul Chandra'); }); });
+  mo.observe(box,{childList:true,subtree:true});
+})();

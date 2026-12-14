@@ -24,7 +24,7 @@
   var root = document.createElement('div');
   root.className = 'cb';
   root.innerHTML =
-    '<button class="cb__launch" type="button" aria-expanded="false" aria-controls="cb-panel">' +
+    '<button class="cb__launch" type="button" aria-label="Chat with Emma" aria-expanded="false" aria-controls="cb-panel">' +
       '<span class="cb__dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>' +
       '<span class="cb__label">Chat with Emma</span></button>' +
     '<section class="cb__panel" id="cb-panel" role="dialog" aria-label="Chat with Cookies Encode" hidden>' +
