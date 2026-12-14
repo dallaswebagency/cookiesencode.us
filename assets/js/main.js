@@ -247,3 +247,13 @@
   var mo=new MutationObserver(function(){ box.querySelectorAll('iframe:not([title])').forEach(function(f){ f.setAttribute('title','Book a call with Nakul Chandra'); }); });
   mo.observe(box,{childList:true,subtree:true});
 })();
+
+/* Pages with an embedded calendar: every booking button scrolls to it instead of opening zcal */
+(function(){
+  var cal=document.getElementById('schedule'); if(!cal) return;
+  document.querySelectorAll('a[href*="zcal.co/cookiesencode"]').forEach(function(a){
+    if(cal.contains(a)) return;
+    a.setAttribute('href','#schedule'); a.removeAttribute('target'); a.removeAttribute('rel');
+    a.addEventListener('click',function(e){ e.preventDefault(); cal.scrollIntoView({behavior:'smooth',block:'start'}); history.replaceState(null,'','#schedule'); });
+  });
+})();

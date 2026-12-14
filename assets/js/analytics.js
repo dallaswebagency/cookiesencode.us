@@ -63,7 +63,7 @@
     if (!a || a.closest('.cc')) return;
     var href = a.getAttribute('href') || '';
     var text = (a.innerText || a.getAttribute('aria-label') || '').trim().slice(0, 60);
-    if (/zcal\.co/.test(href)) {
+    if (/zcal\.co/.test(href) || href === '#schedule') {
       window.ceTrack('book_call_click', { link_text: text, cta_location: where(a), link_url: href });
     } else if (/^mailto:/.test(href)) {
       window.ceTrack('email_click', { link_text: href.replace('mailto:', ''), cta_location: where(a) });
