@@ -1820,3 +1820,8 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .bc-embed .zcal-inline-widget { min-height: 640px; }
 .bc-embed .zcal-inline-widget > a { display: block; padding: 28px; color: var(--midnight); font-weight: 600; }
 .bc-embed iframe { width: 100% !important; min-height: 640px; border: 0; display: block; }
+/* Process steps on light mist sections */
+.plate.mist .pr p { color: var(--steel); }
+.plate.mist .pr h3 { color: var(--midnight); }
+.plate.mist .pr__icon { box-shadow: 0 0 0 10px var(--mist); }
+.plate.paper .role b, .plate.mist .role b, .plate.white .role b, .roles .role__price b { color: var(--deep-champagne); }
