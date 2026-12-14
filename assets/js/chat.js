@@ -5,7 +5,7 @@
   'use strict';
   var INBOX = 'nc@cookiesencode.us';
   var ENDPOINT = 'https://formsubmit.co/ajax/' + INBOX;
-  var BOOK = (document.querySelector('a[href*="book-a-call/"]') || {}).href || 'book-a-call/';
+  var BOOK = 'https://zcal.co/cookiesencode/nakul';
 
   var steps = [
     { key: 'service', bot: "Hi, I'm Emma, the AI assistant at Cookies Encode. What would you like help with today?",
