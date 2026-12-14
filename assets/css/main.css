@@ -510,7 +510,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .bc-facts b { display: block; font-size: .98rem; }
 .bc-facts span:not(.icon-tile) { font-size: .82rem; color: var(--pewter); }
 
-.bc-takeaways { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.bc-takeaways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .bc-take { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 30px 26px; transition: border-color .3s, transform .4s var(--ease), box-shadow .4s var(--ease); }
 .bc-take:hover { border-color: var(--champagne); transform: translateY(-6px); box-shadow: 0 30px 50px -30px rgba(16, 20, 31, .4); }
 .bc-take .icon-tile { width: 52px; height: 52px; margin-bottom: 24px; }
@@ -607,7 +607,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
   .is-open .mega--sm a:hover { background: transparent; color: var(--white); }
   .is-open .mega-cta { display: block; padding-top: 28px; }
   .hero__inner, .hire, .faq, .book__inner, .bc-hero__inner, .bc-agenda, .bc-founder { grid-template-columns: 1fr; }
-  .bc-takeaways { grid-template-columns: 1fr 1fr; }
+  .bc-takeaways { grid-template-columns: 1fr; }
   .bc-ways { grid-template-columns: 1fr; max-width: 640px; }
   .bc-founder__card { max-width: 420px; }
   .faq__side { position: static; }

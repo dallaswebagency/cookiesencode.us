@@ -49,6 +49,12 @@
     els.forEach((el) => el.classList.add('is-in'));
   }
 
+  // FAQ: only one answer open at a time on a page
+  const faqs = document.querySelectorAll('.faq__list details, .faqg details');
+  faqs.forEach((d) => d.addEventListener('toggle', () => {
+    if (d.open) faqs.forEach((other) => { if (other !== d) other.open = false; });
+  }));
+
   // Booking calendar: weekdays from today for the next 60 days are selectable
   document.querySelectorAll('.cal').forEach((cal) => {
     const grid = cal.querySelector('.cal__grid');
