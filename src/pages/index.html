@@ -181,59 +181,6 @@
     </div>
 </section>
 
-<!-- ================= COOKIE DROP (scroll story) ================= -->
-<section class="stk" id="stack" aria-labelledby="stk-title">
-  <div class="stk__pin">
-    <div class="container stk__grid">
-      <div class="stk__copy">
-        <span class="label stk__eyebrow">Freshly encoded</span>
-        <h2 id="stk-title" class="sr-only">How we build your AI system, layer by layer</h2>
-        <div class="stk__steps">
-          <div class="stk__step is-on"><span class="stk__no">Layer 01 · The base</span><p class="stk__h">It starts with your&nbsp;data.</p><p class="stk__p">Your CRM, inbox, documents and spreadsheets already hold the answers. We connect them safely, so nothing gets copied by hand again.</p></div>
-          <div class="stk__step"><span class="stk__no">Layer 02 · The rich part</span><p class="stk__h">Smart at the&nbsp;core.</p><p class="stk__p">We add the right AI model for the job, from Claude to GPT to Gemini, set up around how your business really works.</p></div>
-          <div class="stk__step"><span class="stk__no">Layer 03 · The toasted bit</span><p class="stk__h">Wired to do the&nbsp;work.</p><p class="stk__p">Agents and automations route leads, draft replies, update records and flag what needs a human. Quietly, all day.</p></div>
-          <div class="stk__step"><span class="stk__no">Layer 04 · The finish</span><p class="stk__h">Built around your&nbsp;team.</p><p class="stk__p">A clean app or dashboard on top that your people actually open. Simple screens, real numbers.</p></div>
-          <div class="stk__step"><span class="stk__no">Fresh every month</span><p class="stk__h">Impossible to&nbsp;resist.</p><p class="stk__p">Every layer built, tested and kept fresh by one monthly team. Hungry for yours?</p><div class="stk__cta"><a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a call</a><a class="btn btn--ghost" href="{{base}}how-we-work/">See how we work</a></div></div>
-        </div>
-        <ol class="stk__rail" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
-      </div>
-      <div class="stk__stage" aria-hidden="true">
-        <div class="stk__glow"></div>
-        <div class="stk__shadow"></div>
-        <div class="stk__pile">
-          <img class="drop drop--c1" src="{{base}}assets/img/cookie/cookie.svg" alt="" width="400" height="170">
-          <img class="drop drop--ch" src="{{base}}assets/img/cookie/choc.svg" alt="" width="400" height="150">
-          <img class="drop drop--m" src="{{base}}assets/img/cookie/mallow.svg" alt="" width="400" height="190">
-          <img class="drop drop--c2" src="{{base}}assets/img/cookie/cookie.svg" alt="" width="400" height="170">
-        </div>
-        <span class="stk__hint">Scroll to stack</span>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-(function(){
-  var s=document.getElementById('stack'); if(!s) return;
-  var steps=s.querySelectorAll('.stk__step'), rail=s.querySelectorAll('.stk__rail li'), drops=s.querySelectorAll('.drop'), cur=-1, tick=false;
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ s.classList.add('stk--static'); drops.forEach(function(d){d.style.setProperty('--p',1)}); return; }
-  function clamp(v){return v<0?0:v>1?1:v}
-  function drop(t){ // fall with a small bounce at the end
-    if(t<.75){ var u=t/.75; return u*u; }
-    var u=(t-.75)/.25; return 1-Math.sin(u*Math.PI)*0.06;
-  }
-  function update(){
-    tick=false;
-    var r=s.getBoundingClientRect(), total=s.offsetHeight-window.innerHeight, P=clamp(-r.top/total), x=P*5;
-    for(var i=0;i<drops.length;i++){ var t=clamp((x-i+0.1)/0.9); drops[i].style.setProperty('--p',drop(t).toFixed(3)); drops[i].style.setProperty('--o',clamp(t*4).toFixed(2)); }
-    s.style.setProperty('--done',clamp(x-4).toFixed(3));
-    var k=Math.min(4,Math.floor(x+0.05));
-    if(k!==cur){ cur=k; steps.forEach(function(e,j){e.classList.toggle('is-on',j===k)}); rail.forEach(function(e,j){e.classList.toggle('is-on',j<=k)}); s.classList.toggle('stk--moved',P>.02); }
-  }
-  function req(){ if(!tick){ tick=true; requestAnimationFrame(update); } }
-  window.addEventListener('scroll',req,{passive:true}); window.addEventListener('resize',req); update();
-})();
-</script>
-
 <!-- ================= PROBLEMS ================= -->
 <section class="section">
   <div class="container">
