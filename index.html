@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://cookiesencode.us/assets/img/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="preload" href="./assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/css/main.css?v=dc41f201">
+  <link rel="stylesheet" href="./assets/css/main.css?v=933aac15">
   <!-- GA4 / Google Tag Manager: paste the container snippet here when the ID is ready -->
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -379,6 +379,94 @@
       <ul class="marquee__track" aria-hidden="true"><li class="tool"><svg class="tool__logo" style="--brand:#21759B"><use href="#lg-wordpress"/></svg><span>WordPress</span></li><li class="tool"><svg class="tool__logo" style="--brand:#7AB55C"><use href="#lg-shopify"/></svg><span>Shopify</span></li><li class="tool"><svg class="tool__logo" style="--brand:#96588A"><use href="#lg-woocommerce"/></svg><span>WooCommerce</span></li><li class="tool"><svg class="tool__logo" style="--brand:#146EF5"><use href="#lg-webflow"/></svg><span>Webflow</span></li><li class="tool"><svg class="tool__logo" style="--brand:#92003B"><use href="#lg-elementor"/></svg><span>Elementor</span></li><li class="tool"><svg class="tool__logo" style="--brand:#61DAFB"><use href="#lg-react"/></svg><span>React</span></li><li class="tool"><svg class="tool__logo" style="--brand:#000000"><use href="#lg-nextdotjs"/></svg><span>Next.js</span></li><li class="tool"><svg class="tool__logo" style="--brand:#5FA04E"><use href="#lg-nodedotjs"/></svg><span>Node.js</span></li><li class="tool"><svg class="tool__logo" style="--brand:#FF2D20"><use href="#lg-laravel"/></svg><span>Laravel</span></li><li class="tool"><svg class="tool__logo" style="--brand:#02569B"><use href="#lg-flutter"/></svg><span>Flutter</span></li><li class="tool"><svg class="tool__logo" style="--brand:#3FCF8E"><use href="#lg-supabase"/></svg><span>Supabase</span></li><li class="tool"><svg class="tool__logo" style="--brand:#DD2C00"><use href="#lg-firebase"/></svg><span>Firebase</span></li><li class="tool"><svg class="tool__logo" style="--brand:#000000"><use href="#lg-vercel"/></svg><span>Vercel</span></li><li class="tool"><svg class="tool__logo" style="--brand:#4285F4"><use href="#lg-googlecloud"/></svg><span>Google Cloud</span></li><li class="tool"><svg class="tool__logo" style="--brand:#635BFF"><use href="#lg-stripe"/></svg><span>Stripe</span></li><li class="tool"><svg class="tool__logo" style="--brand:#F24E1E"><use href="#lg-figma"/></svg><span>Figma</span></li><li class="tool"><svg class="tool__logo" style="--brand:#FF7A59"><use href="#lg-hubspot"/></svg><span>HubSpot</span></li><li class="tool"><svg class="tool__logo" style="--brand:#4285F4"><use href="#lg-googleads"/></svg><span>Google Ads</span></li><li class="tool"><svg class="tool__logo" style="--brand:#E37400"><use href="#lg-googleanalytics"/></svg><span>Google Analytics</span></li><li class="tool"><svg class="tool__logo" style="--brand:#FFE01B"><use href="#lg-mailchimp"/></svg><span>Mailchimp</span></li><li class="tool"><svg class="tool__logo" style="--brand:#FF642D"><use href="#lg-semrush"/></svg><span>Semrush</span></li></ul>
     </div>
 </section>
+
+<!-- ================= CODE COOKIE (scroll story) ================= -->
+<section class="stk" id="stack" aria-labelledby="stk-title">
+  <div class="stk__pin">
+    <div class="container stk__grid">
+      <div class="stk__copy">
+        <span class="label stk__eyebrow">Freshly encoded</span>
+        <h2 id="stk-title" class="sr-only">How we turn code into results, one step at a time</h2>
+        <div class="stk__steps">
+          <div class="stk__step is-on"><span class="stk__no">01 · The ingredients</span><p class="stk__h">Raw&nbsp;code.</p><p class="stk__p">Every great build starts as scattered pieces: data, tools and ideas that don't talk to each other yet.</p></div>
+          <div class="stk__step"><span class="stk__no">02 · The mix</span><p class="stk__h">Mixed with intelligence.</p><p class="stk__p">We pull it all together with the right AI model, shaped around how your business really works.</p></div>
+          <div class="stk__step"><span class="stk__no">03 · The bake</span><p class="stk__h">Baked to&nbsp;perfection.</p><p class="stk__p">Agents, automations and apps, tested until every layer holds. Golden, never half done.</p></div>
+          <div class="stk__step"><span class="stk__no">04 · The first bite</span><p class="stk__h">Take a&nbsp;bite.</p><p class="stk__p">Your team feels it from day one: faster replies, fewer manual tasks and every lead followed up.</p></div>
+          <div class="stk__step"><span class="stk__no">Fresh every month</span><p class="stk__h">Cookies, encoded.</p><p class="stk__p">One monthly team that writes the code, bakes it into your business and keeps it fresh. Hungry for yours?</p><div class="stk__cta"><a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a call</a><a class="btn btn--ghost" href="./how-we-work/">See how we work</a></div></div>
+        </div>
+        <ol class="stk__rail" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+      </div>
+      <div class="stk__stage" aria-hidden="true"><canvas class="stk__canvas"></canvas><span class="stk__hint">Scroll to bake</span></div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var s=document.getElementById('stack'); if(!s) return;
+  var steps=s.querySelectorAll('.stk__step'), rail=s.querySelectorAll('.stk__rail li');
+  var cv=s.querySelector('canvas'), cx=cv.getContext('2d');
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G='{}[]()<>/;=+*#$&_01:.!?%'.split(''), N=0, pts=[], W=0, H=0, R=0, dpr=1, P=still?1:0, cur=-1, vis=true, t0=performance.now();
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  function clamp(v){return v<0?0:v>1?1:v}
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  function edge(a){return 1+0.04*Math.sin(5*a+1)+0.025*Math.sin(11*a)+0.015*Math.sin(17*a+2)}
+  var chips=[[-.35,-.3,.17],[.28,-.42,.13],[.05,-.02,.16],[.45,.12,.12],[-.48,.18,.13],[-.12,.45,.15],[.3,.5,.11],[-.05,-.62,.1],[.62,-.12,.09]];
+  var bite={x:.78,y:-.62,r:.42};
+  function build(){
+    var b=cv.getBoundingClientRect(); dpr=Math.min(2,window.devicePixelRatio||1);
+    W=b.width; H=b.height; cv.width=W*dpr; cv.height=H*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+    R=Math.min(W,H)*0.36; var step=Math.max(9,R/17); pts=[];
+    for(var y=-R*1.1;y<=R*1.1;y+=step) for(var x=-R*1.1;x<=R*1.1;x+=step){
+      var jx=x+rnd(-step*.3,step*.3), jy=y+rnd(-step*.3,step*.3), d=Math.hypot(jx,jy), a=Math.atan2(jy,jx);
+      if(d>R*edge(a)) continue;
+      var nx=jx/R, ny=jy/R, chip=false;
+      for(var c=0;c<chips.length;c++){ if(Math.hypot(nx-chips[c][0],ny-chips[c][1])<chips[c][2]) {chip=true;break;} }
+      var bt=Math.hypot(nx-bite.x,ny-bite.y)<bite.r;
+      pts.push({tx:jx,ty:jy,sx:rnd(-W*.55,W*.55),sy:rnd(-H*.55,H*.55),ph:rnd(0,6.28),sp:rnd(.4,1.2),g:G[(Math.random()*G.length)|0],chip:chip,bite:bt,
+        vx:(nx-bite.x+.6)*rnd(.6,1.4),vy:(ny-bite.y-.2)*rnd(.6,1.4),d:d/R,sz:rnd(.85,1.2),delay:rnd(0,.35)});
+    }
+    N=pts.length;
+  }
+  function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+  var CODE=[220,200,162], EDGE=[156,96,42], MID=[208,152,86], CEN=[232,184,116], CHOC=[42,24,16];
+  function frame(now){
+    requestAnimationFrame(frame); if(!vis) return;
+    var t=(now-t0)/1000, x=P*5;
+    var form=ease(clamp((x-.55)/1.25)), bake=ease(clamp((x-1.9)/.9)), bitten=clamp((x-2.9)/1.1), done=ease(clamp(x-3.8));
+    cx.clearRect(0,0,W,H);
+    var ox=W/2, oy=H/2, rot=-0.35+P*0.9+Math.sin(t*.3)*.03*(1-bake), fs=Math.max(10,R/14);
+    if(bake>0){ var gr=cx.createRadialGradient(ox,oy,R*.2,ox,oy,R*1.6); gr.addColorStop(0,'rgba(220,200,162,'+(.16*bake+.1*done)+')'); gr.addColorStop(1,'rgba(220,200,162,0)'); cx.fillStyle=gr; cx.fillRect(0,0,W,H); }
+    cx.font='600 '+fs+'px "Geist Mono", ui-monospace, monospace'; cx.textAlign='center'; cx.textBaseline='middle';
+    var cr=Math.cos(rot), sr=Math.sin(rot);
+    for(var i=0;i<N;i++){
+      var p=pts[i], f=clamp((form-p.delay*.6)/(1-p.delay*.6)); f=ease(f);
+      var dx=p.sx+Math.sin(t*p.sp+p.ph)*18, dy=p.sy+Math.cos(t*p.sp*.8+p.ph)*18;
+      var rx=p.tx*cr-p.ty*sr, ry=p.tx*sr+p.ty*cr;
+      var px=dx+(rx-dx)*f, py=dy+(ry-dy)*f, al=.35+.5*f;
+      if(p.bite&&bitten>0){ var b2=clamp((bitten-p.delay*.5)*1.6); px+=p.vx*R*1.3*b2; py+=p.vy*R*1.3*b2+R*1.4*b2*b2; al*=1-b2; if(al<=.01) continue; }
+      var col;
+      if(p.chip) col=mix(CODE,CHOC,bake); else col=mix(CODE, p.d>.82?EDGE:(p.d>.45?MID:CEN), bake);
+      var fl=(1-f)*.5*(Math.sin(t*3+p.ph)+1); 
+      cx.fillStyle='rgba('+(col[0]|0)+','+(col[1]|0)+','+(col[2]|0)+','+Math.min(1,al+fl*.2)+')';
+      var g=p.g; if(f<1&&((t*4+p.ph*3)|0)%7===0) g=G[((t*9+i)|0)%G.length];
+      if(p.chip&&bake>.3){ cx.font='800 '+(fs*1.25)+'px "Geist Mono", ui-monospace, monospace'; cx.fillStyle='rgba('+(col[0]|0)+','+(col[1]|0)+','+(col[2]|0)+','+Math.min(1,al+.35*bake)+')'; cx.fillText(i%2?'{':'}', ox+px, oy+py); cx.font='600 '+fs+'px "Geist Mono", ui-monospace, monospace'; } else cx.fillText(g, ox+px, oy+py);
+    }
+    s.style.setProperty('--done',done.toFixed(3));
+  }
+  function update(){
+    if(still) return;
+    var r=s.getBoundingClientRect(), total=s.offsetHeight-window.innerHeight;
+    P=clamp(-r.top/total); vis=r.bottom>0&&r.top<window.innerHeight;
+    var k=Math.min(4,Math.floor(P*5+0.05));
+    if(k!==cur){ cur=k; steps.forEach(function(e,j){e.classList.toggle('is-on',j===k)}); rail.forEach(function(e,j){e.classList.toggle('is-on',j<=k)}); s.classList.toggle('stk--moved',P>.02); }
+  }
+  if(still){ s.classList.add('stk--static'); }
+  build(); update(); requestAnimationFrame(frame);
+  window.addEventListener('scroll',update,{passive:true});
+  var rt; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){build();update();},150)});
+})();
+</script>
 
 <!-- ================= PROBLEMS ================= -->
 <section class="section">
@@ -871,7 +959,7 @@
 </aside>
 <script type="application/json" id="rv-data">[{"n": "Jillian Brandon", "c": "AU", "d": "2026-11", "t": "The team at Dallas Web Agency are friendly, efficient, and proactive. I would highly recommend them."}, {"n": "Petter", "c": "US", "d": "2026-11", "t": "We recently got our website redesigned and they’ve went above and beyond to make sure the site was perfect."}, {"n": "Moagi Mokgosi", "c": "BW", "d": "2026-09", "t": "Their professionalism, attention to detail & work delivery is of the highest standard."}, {"n": "Otmar", "c": "ES", "d": "2026-06", "t": "Great work from a great team! The process was smooth, professional, and the final website exceeded expectations."}, {"n": "Media Components", "c": "US", "d": "2026-01", "t": "Working with Dallas Web Agency helped us take on more client work without adding internal overhead."}, {"n": "Ryan Stevenson", "c": "US", "d": "2025-12", "t": "Without their help, I am not sure I could have built as strong of a product."}, {"n": "Kara Ann", "c": "US", "d": "2025-12", "t": "They were super responsive, very quick, very professional and understand the technology well."}, {"n": "Vinita Ramtri", "c": "GB", "d": "2025-09", "t": "Nakul takes genuine interest in what we’re trying to achieve, and comes up with suggestions."}, {"n": "Jennifer", "c": "US", "d": "2025-06", "t": "Their professionalism, reliability, and clear communication make them a trusted extension of my team."}, {"n": "Mike R.", "c": "US", "d": "2026-12", "t": "The work was done as requested and if there were errors they were corrected quickly."}, {"n": "Drew Martin", "c": "US", "d": "2026-02", "t": "He has helped us with all facets of our business's online presence and backend functionality."}, {"n": "Christopher McCormack", "c": "US", "d": "2025-06", "t": "The entire team at Dallas Web Agency does an outstanding job providing digital marketing services for our agency."}]</script>
 
-<script src="./assets/js/main.js?v=dc41f201" defer></script>
-<script src="./assets/js/chat.js?v=dc41f201" defer></script>
+<script src="./assets/js/main.js?v=933aac15" defer></script>
+<script src="./assets/js/chat.js?v=933aac15" defer></script>
 </body>
 </html>
