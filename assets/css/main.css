@@ -1826,3 +1826,14 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .plate.mist .pr__icon { box-shadow: 0 0 0 10px var(--mist); }
 .plate.paper .role b, .plate.mist .role b, .plate.white .role b, .roles .role__price b { color: var(--deep-champagne); }
 
+
+/* Home hero: animated logo mark */
+.hmark { display: none; }
+@media (min-width: 1025px) {
+  .hero--home .bitfield { opacity: .35; }
+  .hmark { display: block; position: absolute; right: -2%; top: 50%; width: min(34vw, 60vh, 540px); aspect-ratio: 1; transform: translateY(-68%); perspective: 900px; pointer-events: none; z-index: 0; }
+  .hmark::before { content: ""; position: absolute; inset: 14%; border-radius: 50%; background: radial-gradient(closest-side, rgba(220,200,162,.14), transparent); }
+  .hmark canvas { width: 100%; height: 100%; display: block; position: relative; }
+  .hero--home .hero__inner > div:first-child { position: relative; z-index: 1; }
+  .hero--home .tp-badge { z-index: 2; }
+}
