@@ -257,3 +257,76 @@
     a.addEventListener('click',function(e){ e.preventDefault(); cal.scrollIntoView({behavior:'smooth',block:'start'}); history.replaceState(null,'','#schedule'); });
   });
 })();
+
+/* Twinkle: a random share of the background bits fade softly in and out */
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fields = document.querySelectorAll('.bitfield');
+  fields.forEach(function (svg) {
+    svg.querySelectorAll('rect').forEach(function (r) {
+      if (Math.random() > 0.45) return;
+      r.classList.add('tw');
+      r.style.animationDuration = (2.2 + Math.random() * 3.6).toFixed(2) + 's';
+      r.style.animationDelay = (-Math.random() * 6).toFixed(2) + 's';
+    });
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.target.classList.toggle('bf-paused', !e.isIntersecting); });
+    });
+    fields.forEach(function (f) { io.observe(f); });
+  }
+})();
+
+/* Starfield: twinkling bits across the whole hero section */
+(function () {
+  var heroes = document.querySelectorAll('.hero');
+  if (!heroes.length) return;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var TONES = ['58,65,87', '90,96,114', '90,96,114', '220,200,162', '237,228,210'];
+  var CELL = 14;
+  heroes.forEach(function (hero) {
+    var cv = document.createElement('canvas');
+    cv.className = 'starfield';
+    cv.setAttribute('aria-hidden', 'true');
+    hero.insertBefore(cv, hero.firstChild);
+    var cx = cv.getContext('2d'), stars = [], W = 0, H = 0, dpr = 1, raf = 0, visible = true, last = 0;
+    function build() {
+      var r = hero.getBoundingClientRect();
+      W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      stars = [];
+      for (var x = 0; x < W; x += CELL) for (var y = 0; y < H; y += CELL) {
+        if (Math.random() > 0.13) continue;
+        var roll = Math.random() * 1.2, tone = roll < .3 ? 0 : roll < .75 ? 1 : roll < 1.15 ? 2 : roll < 1.4 ? 3 : 4;
+        stars.push({ x: x + 4, y: y + 4, s: tone > 2 ? 4 : 3, c: TONES[tone], a: tone > 2 ? .85 : .7,
+          tw: Math.random() < .6, sp: .6 + Math.random() * 1.6, ph: Math.random() * 6.283 });
+      }
+      draw(performance.now());
+    }
+    function draw(now) {
+      var t = still ? 0 : now / 1000;
+      cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i], k = s.tw && !still ? 0.1 + 0.9 * (0.5 + 0.5 * Math.sin(t * s.sp + s.ph)) : 1;
+        cx.fillStyle = 'rgba(' + s.c + ',' + (s.a * k).toFixed(3) + ')';
+        cx.fillRect(s.x, s.y, s.s, s.s);
+      }
+    }
+    function loop(now) {
+      raf = 0;
+      if (now - last > 33) { last = now; draw(now); }
+      if (visible) raf = requestAnimationFrame(loop);
+    }
+    build();
+    if (window.ResizeObserver) new ResizeObserver(build).observe(hero); else window.addEventListener('resize', build);
+    if (still) return;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        visible = es[0].isIntersecting;
+        if (visible && !raf) raf = requestAnimationFrame(loop);
+      }).observe(hero);
+    }
+    raf = requestAnimationFrame(loop);
+  });
+})();

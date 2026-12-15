@@ -1849,3 +1849,16 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .cc .btn--ghost { color: var(--white); box-shadow: inset 0 0 0 1px rgba(245,246,247,.35); }
 @media (max-width: 600px) { .cc { left: 12px; right: 12px; bottom: 12px; width: auto; margin-left: 0; } }
 #schedule { scroll-margin-top: 110px; }
+
+/* Twinkling background bits */
+@keyframes bf-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .12; } }
+.bitfield rect.tw { animation: bf-twinkle 3s ease-in-out infinite; }
+.bitfield.bf-paused rect.tw { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .bitfield rect.tw { animation: none; } }
+
+/* Hero starfield canvas sits behind the content */
+.hero > .starfield { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero > .container, .hero > .hero__inner { position: relative; z-index: 1; }
+
+/* The starfield replaces the old right-hand patch in heroes */
+.hero .bitfield { display: none; }
