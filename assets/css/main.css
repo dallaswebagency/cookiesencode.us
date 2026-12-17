@@ -1875,3 +1875,5 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .fdr__li { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; color: #0A66C2; background: rgba(10,102,194,.08); transition: background .2s, color .2s; }
 .fdr__li svg { width: 16px; height: 16px; }
 .fdr__li:hover { background: #0A66C2; color: #fff; }
+.fdr__card { text-align: center; }
+.fdr__card .fdr__photo { width: 76px; height: 76px; margin: 0 auto 16px; }
