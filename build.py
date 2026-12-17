@@ -66,7 +66,7 @@ ORG = {
     "url": SITE,
     "slogan": "Growth, encoded.",
     "description": "Cookies Encode is a monthly AI and custom software team for businesses, startups and agencies.",
-    "founder": [{"@type": "Person", "name": "Nakul Chandra", "jobTitle": "Founder"}, {"@type": "Person", "name": "Karen Fennell", "jobTitle": "Co-founder & Chief Strategist"}],
+    "founder": [{"@type": "Person", "name": "Nakul Chandra", "jobTitle": "Co-founder & Account Director"}, {"@type": "Person", "name": "Karen Fennell", "jobTitle": "Co-founder & Chief Strategist"}],
     "areaServed": ["North America", "Europe", "Australia"],
     "logo": SITE + "favicon.svg",
     "image": SITE + "assets/img/og-cover.png",
