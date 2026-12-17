@@ -1862,3 +1862,13 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 
 /* The starfield replaces the old right-hand patch in heroes */
 .hero .bitfield { display: none; }
+
+/* About: founders */
+.fdr__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; max-width: 920px; margin: 48px auto 0; }
+.fdr__card { background: var(--white); border: 1px solid rgba(20,22,31,.08); border-radius: 18px; padding: 34px 32px; box-shadow: 0 24px 50px -36px rgba(20,22,31,.35); }
+.fdr__photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; display: block; margin-bottom: 20px; }
+.fdr__initials { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #E6D5B3, #C9A26A); color: var(--midnight); font: 600 1.9rem/1 var(--font-display); letter-spacing: -.02em; }
+.fdr__card h3 { margin: 0; font-size: 1.45rem; color: var(--midnight); }
+.fdr__role { margin: 6px 0 14px; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #7A6A4C; }
+.fdr__card p:not(.fdr__role) { color: var(--night); line-height: 1.6; margin: 0 0 16px; }
+@media (max-width: 760px) { .fdr__grid { grid-template-columns: 1fr; } }
