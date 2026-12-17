@@ -1877,3 +1877,5 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .fdr__li:hover { background: #0A66C2; color: #fff; }
 .fdr__card { text-align: center; }
 .fdr__card .fdr__photo { width: 76px; height: 76px; margin: 0 auto 16px; }
+.cs-note--solo { grid-template-columns: 1fr; max-width: 760px; margin-inline: auto; }
+.cs-note--solo h2 { margin-bottom: 22px; }
