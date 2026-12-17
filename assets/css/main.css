@@ -1872,3 +1872,6 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .fdr__role { margin: 6px 0 14px; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #7A6A4C; }
 .fdr__card p:not(.fdr__role) { color: var(--night); line-height: 1.6; margin: 0 0 16px; }
 @media (max-width: 760px) { .fdr__grid { grid-template-columns: 1fr; } }
+.fdr__li { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; color: #0A66C2; background: rgba(10,102,194,.08); transition: background .2s, color .2s; }
+.fdr__li svg { width: 16px; height: 16px; }
+.fdr__li:hover { background: #0A66C2; color: #fff; }
