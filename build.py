@@ -35,14 +35,14 @@ HEAD = """<!DOCTYPE html>
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{site}assets/img/og-cover.png">
+  <meta property="og:image" content="{site}{ogimg}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{description}">
-  <meta name="twitter:image" content="{site}assets/img/og-cover.png">{robots}
+  <meta name="twitter:image" content="{site}{ogimg}">{robots}
   <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
   <link rel="preload" href="{base}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{base}assets/css/main.css?v={ver}">
@@ -68,14 +68,15 @@ ORG = {
     "description": "Cookies Encode is a monthly AI and custom software team for businesses, startups and agencies.",
     "founder": [{"@type": "Person", "name": "Nakul Chandra", "jobTitle": "Co-founder & Account Director"}, {"@type": "Person", "name": "Karen Fennell", "jobTitle": "Co-founder & Chief Strategist", "sameAs": ["https://www.linkedin.com/in/karenfennellweb/"]}],
     "areaServed": ["North America", "Europe", "Australia"],
-    "logo": SITE + "favicon.svg",
+    "logo": {"@type": "ImageObject", "url": SITE + "assets/img/logo-512.png", "width": 512, "height": 512},
     "image": SITE + "assets/img/og-cover.png",
     "email": "nc@cookiesencode.us",
     "address": {"@type": "PostalAddress", "streetAddress": "2870 Liberty Street, 36", "addressLocality": "Dallas", "addressRegion": "TX", "postalCode": "75212", "addressCountry": "US"},
     "sameAs": ["https://www.linkedin.com/company/cookiesencode/", "https://www.trustpilot.com/review/dallaswebagency.us"],
     "alternateName": "Dallas Web Agency",
-    "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "37", "bestRating": "5"},
 }
+
+SERVICE_PREFIXES = ("services/", "agency-partners/white-label-ai/")
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
     "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "testimonials": "Testimonials"}
@@ -119,6 +120,11 @@ def build_page(src):
             name = meta.get("crumb") if i == len(segs) - 1 and meta.get("crumb") else CRUMB_NAMES.get(s, meta["title"].split(" | ")[0] if i == len(segs) - 1 else s.replace("-", " ").title())
             items.append({"@type": "ListItem", "position": i + 2, "name": name, "item": SITE + acc})
         graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": items})
+    if path.startswith(SERVICE_PREFIXES) and path != "services/":
+        name = meta["title"].split(" | ")[0]
+        graph.append({"@type": "Service", "@id": url + "#service", "name": name, "serviceType": meta.get("service_type", name),
+                      "description": meta["description"], "url": url, "provider": {"@id": SITE + "#organization"},
+                      "areaServed": ORG["areaServed"], "audience": {"@type": "BusinessAudience", "audienceType": "Small and mid-sized businesses, startups and agencies"}})
     graph += meta.get("schema", [])
     schema = json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2)
 
@@ -127,7 +133,7 @@ def build_page(src):
     footer = (SRC / "partials/footer.html").read_text()
 
     robots = '\n  <meta name="robots" content="noindex, follow">' if meta.get("noindex") else ""
-    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER)
+    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER, ogimg=meta.get("image", "assets/img/og-cover.png"))
     html += sprite + header + '<main id="main">\n' + body + "</main>\n" + footer
     html += f'<script src="{base}assets/js/analytics.js?v={VER}" defer></script>\n<script src="{base}assets/js/main.js?v={VER}" defer></script>\n<script src="{base}assets/js/chat.js?v={VER}" defer></script>\n</body>\n</html>\n'
 
@@ -144,8 +150,12 @@ def build_page(src):
 
 
 def write_sitemap():
+    """lastmod only moves when a page's built HTML changes (tracked in sitemap-dates.json)."""
     from datetime import date
-    urls = []
+    dates_file = ROOT / "sitemap-dates.json"
+    try: dates = json.loads(dates_file.read_text())
+    except Exception: dates = {}
+    urls, llms = [], {}
     for page in sorted((SRC / "pages").rglob("*.html")):
         m = re.match(r"\s*<!--meta (.*?)-->", page.read_text(), re.S)
         meta = json.loads(m.group(1))
@@ -153,7 +163,21 @@ def write_sitemap():
             continue
         depth = meta["path"].count("/")
         pr = "1.0" if not meta["path"] else "0.8" if depth == 1 else "0.7"
-        urls.append(f"  <url><loc>{SITE}{meta['path']}</loc><lastmod>{date.today().isoformat()}</lastmod><priority>{pr}</priority></url>")
+        built = (ROOT / meta["path"] / "index.html").read_text()
+        built = re.sub(r"\?v=[0-9a-f]{8}", "", built)
+        h = _h.md5(built.encode()).hexdigest()
+        rec = dates.get(meta["path"])
+        if not rec or rec["hash"] != h:
+            rec = dates[meta["path"]] = {"hash": h, "lastmod": date.today().isoformat()}
+        urls.append(f"  <url><loc>{SITE}{meta['path']}</loc><lastmod>{rec['lastmod']}</lastmod><priority>{pr}</priority></url>")
+        sec = "Blog" if meta["path"].startswith("blog/") and meta["path"] != "blog/" else "Services" if meta["path"].startswith(SERVICE_PREFIXES) else "Company"
+        if meta["path"] not in ("privacy-policy/", "terms/"):
+            llms.setdefault(sec, []).append(f"- [{meta['title'].split(' | ')[0]}]({SITE}{meta['path']}): {meta['description']}")
+    dates_file.write_text(json.dumps(dates, indent=1, sort_keys=True) + "\n")
+    intro = ("# Cookies Encode\n\n> Cookies Encode (formerly Dallas Web Agency) is a monthly AI and custom software team for small and mid-sized businesses, "
+             "startups and agencies. We build AI agents, automations, chatbots, MCP servers and custom software, and run AI SEO, GEO and paid ads. "
+             "Monthly plans start at $999. Based in Dallas, Texas, serving North America, Europe and Australia. Contact: nc@cookiesencode.us\n\n")
+    (ROOT / "llms.txt").write_text(intro + "".join(f"## {k}\n\n" + "\n".join(v) + "\n\n" for k, v in [(k, llms[k]) for k in ("Services", "Company", "Blog") if k in llms]))
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
                "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot", "Bingbot", "Applebot", "Applebot-Extended",

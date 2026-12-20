@@ -1879,3 +1879,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .fdr__card .fdr__photo { width: 76px; height: 76px; margin: 0 auto 16px; }
 .cs-note--solo { grid-template-columns: 1fr; max-width: 760px; margin-inline: auto; }
 .cs-note--solo h2 { margin-bottom: 22px; }
+
+/* Inline links in FAQ intros (SEO internal links to blog guides) */
+.faq__side .lead a{color:var(--ink,#10141F);font-weight:500;text-decoration:underline;text-decoration-color:#C4AD80;text-decoration-thickness:2px;text-underline-offset:3px}
+.faq__side .lead a:hover{text-decoration-color:currentColor}
