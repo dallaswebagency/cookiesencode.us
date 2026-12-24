@@ -20,8 +20,8 @@
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "bf7598ac48fd8b9638e417572d509bb7",
-  "lastmod": "2026-12-23"
+  "hash": "9b5a192c9521df7da6d42ba236157d0d",
+  "lastmod": "2026-12-24"
  },
  "blog/ai-automation-for-small-business/": {
   "hash": "5e09c82f923bd34662d72cea4a1a2db5",
@@ -50,6 +50,10 @@
  "blog/get-cited-in-google-ai-overviews/": {
   "hash": "fd69dd8cdc38d1f2416cf4287396d7d9",
   "lastmod": "2026-12-23"
+ },
+ "blog/mvp-development-cost/": {
+  "hash": "407974ebbbd2c3888a13099718fa443d",
+  "lastmod": "2026-12-24"
  },
  "blog/n8n-vs-zapier-vs-make/": {
   "hash": "cbd175cbfa2139a0d058d6b7e0c79880",
@@ -136,8 +140,8 @@
   "lastmod": "2026-12-21"
  },
  "services/custom-software/saas-mvp/": {
-  "hash": "b9486de619a77da1565c829e175163e8",
-  "lastmod": "2026-12-21"
+  "hash": "e1c9283b7db4003028efd754dd3bbfdc",
+  "lastmod": "2026-12-24"
  },
  "services/custom-software/web-apps/": {
   "hash": "ff186cee20b9bb29139111861b89c2c5",
