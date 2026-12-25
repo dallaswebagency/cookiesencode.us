@@ -43,6 +43,7 @@
 
 ## Blog
 
+- [AI Agents vs Automation: Which Do You Need?](https://cookiesencode.us/blog/ai-agents-vs-automation/): AI agents vs automation in plain English: what each one does, a decision table by task type, real costs and risks, and three workflows to help you choose.
 - [Small Business AI Automation: 2027 Guide](https://cookiesencode.us/blog/ai-automation-for-small-business/): A plain-English guide to AI automation for small businesses: what to automate first, what it costs, how to keep it safe and a 30-day rollout plan.
 - [AI Chatbot Cost for Small Business: What You Really Pay](https://cookiesencode.us/blog/ai-chatbot-cost-small-business/): What an AI chatbot really costs a small business: build, AI usage, platform and upkeep, plus how to tell whether it will pay for itself.
 - [How to Claim Your Business on ChatGPT](https://cookiesencode.us/blog/claim-your-business-on-chatgpt/): A step-by-step guide to claiming your business in ChatGPT's Business Hub: who can claim, how verification works, what to update and what it won't do.

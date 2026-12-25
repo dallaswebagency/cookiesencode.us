@@ -1,0 +1,214 @@
+<!--meta {
+  "title": "AI Agents vs Automation: Which Do You Need? | Cookies Encode",
+  "description": "AI agents vs automation in plain English: what each one does, a decision table by task type, real costs and risks, and three workflows to help you choose.",
+  "path": "blog/ai-agents-vs-automation/",
+  "image": "assets/img/blog/ai-agents-vs-automation.png",
+  "nav": "company",
+  "crumb": "AI agents vs automation",
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "headline": "AI agents vs automation: which does your business need?",
+      "description": "AI agents vs automation in plain English: what each one does, a decision table by task type, real costs and risks, and three workflows to help you choose.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {"@type": "Person", "name": "Nakul Chandra", "url": "https://www.linkedin.com/in/nakulchandra/"},
+      "publisher": {"@id": "https://cookiesencode.us/#organization"},
+      "mainEntityOfPage": "https://cookiesencode.us/blog/ai-agents-vs-automation/",
+      "image": "https://cookiesencode.us/assets/img/blog/ai-agents-vs-automation.png",
+      "keywords": "ai agents vs automation, ai agent vs workflow automation, agentic ai vs automation, when to use an ai agent, ai workflow, ai agent cost"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is the difference between an AI agent and automation?", "acceptedAnswer": {"@type": "Answer", "text": "Automation follows fixed steps that you set once, so the same trigger always leads to the same actions. An AI agent is given a goal and a set of tools, and an AI model decides which steps to take until the job is done. Automation is predictable. An agent is flexible."}},
+        {"@type": "Question", "name": "Is an AI agent better than automation?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. An agent handles messy, changing work better, but it costs more to run, is harder to test and can make mistakes that compound. For tasks that follow the same steps every time, plain automation is cheaper and more reliable."}},
+        {"@type": "Question", "name": "Should a small business start with an AI agent?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Start by automating the repetitive steps, then add an AI step where the work involves reading or writing text. Move to an agent only for jobs that need judgment and change from case to case, such as customer questions about orders."}},
+        {"@type": "Question", "name": "How much does an AI agent cost to run?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the AI model and how many steps each task takes, because an agent calls the model many times. As an illustration, a task using 20,000 input and 2,000 output tokens on Claude Sonnet 5.6 costs about $0.06 at Anthropic's listed prices. A single AI step in a workflow often costs a small fraction of a cent."}},
+        {"@type": "Question", "name": "Are AI agents safe to let loose on customer data?", "acceptedAnswer": {"@type": "Answer", "text": "They can be, with limits. Give the agent only the tools and data it needs, require a person to approve anything sensitive or hard to undo, such as refunds or payments, and log every action. A good agent hands over to a person when it is unsure instead of guessing."}},
+        {"@type": "Question", "name": "How long does it take to build an AI agent?", "acceptedAnswer": {"@type": "Answer", "text": "Our agent builds usually follow a four-week path: map the job in week one, design the guardrails in weeks one and two, then build and test on real past conversations in weeks two to four. After launch we watch it closely and tune it monthly."}}
+      ]
+    }
+  ]
+} -->
+
+<section class="hero ph plate post-hero">
+  {{bitfield:41:64:30}}
+  <div class="container ph__inner">
+    <div class="reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span class="crumbs__sep">/</span><a href="{{base}}blog/">Blog</a><span class="crumbs__sep">/</span><span aria-current="page">AI for business</span></nav>
+      <span class="label">AI for business</span>
+      <h1>AI agents vs automation: which does your business need?</h1>
+      <p class="post-meta"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="36" height="36"><span><b>Nakul Chandra</b>, Co-founder &amp; Account Director</span><span>Published 25 December 2026</span><span>10 min read</span></p>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container post">
+    <article class="prose post__body">
+      <p class="post__intro">Most businesses need automation first and an AI agent only for the few jobs that need judgment. If a task follows the same steps every time, automate it with fixed rules; if it means reading something messy, deciding what to do and picking the next step, an agent may be worth it. In between sits the option most teams overlook: a normal automation with one AI step inside it.</p>
+
+      <div class="post-tldr">
+        <span class="post-tldr__t">TL;DR</span>
+        <ul>
+          <li>Automation runs fixed steps you set once. An AI agent gets a goal and tools, and the AI decides the steps.</li>
+          <li>For most small businesses the best fit is an AI workflow: fixed steps, with AI doing one reading or writing job.</li>
+          <li>Agents cost more to run and are harder to test. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027.</li>
+          <li>Start by listing the task, how often its steps change and what a mistake would cost. That tells you which option fits.</li>
+          <li>Never let an agent take an action you can't undo, such as a refund or payment, without a person approving it.</li>
+        </ul>
+      </div>
+
+      <div class="post-cta">
+        <p><b>Not sure if your job needs an agent?</b> Describe it on a free 30-minute call. We'll tell you straight whether a simple automation will do, and roughly what each option would cost.</p>
+        <a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free call</a>
+      </div>
+
+      <h2 id="s0">What is the difference between an AI agent and automation?</h2>
+      <p>The difference is who decides the next step. In automation, you do. You set the rules once ("when a form comes in, add it to the CRM and email the sales lead") and the same trigger always leads to the same actions. In an AI agent, an AI model decides. It gets a goal, a set of tools such as your CRM or order system, and limits. Then it works out the steps as it goes.</p>
+      <p>Anthropic, the company behind Claude, draws the same line in its guide to <a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">building effective agents</a> (December 2024). It describes workflows as systems where AI models and tools run "through predefined code paths", and agents as systems where the model directs its own process and tool use. OpenAI's <a href="https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/" target="_blank" rel="noopener">practical guide to building agents</a> (January 2026) puts it simply: agents "independently accomplish tasks on your behalf." A chatbot that only answers one question at a time does not count.</p>
+      <p>Neither is better in general. Automation is predictable, cheap and easy to test. An agent is flexible and copes with messy input, but it costs more, runs slower and is harder to check.</p>
+
+      <h2 id="s1">What is an AI workflow, and why is it often the answer?</h2>
+      <p>An AI workflow is a normal automation with an AI model doing one job inside it, such as reading an email, pulling fields out of a PDF or drafting a reply. The steps stay fixed. The AI only fills in the part that used to need a person's eyes.</p>
+      <p>This middle option gets you most of the benefit of AI with little of the risk. Each run takes the same path, so you can test it, log it and fix it. And because the AI does one small job per run, the model bill stays small too.</p>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/ai-agents-vs-automation-levels.webp" alt="Three ways to automate. Automation: fixed rules, very predictable, low running cost, handles messy input poorly. AI workflow: fixed steps with one AI step, highly predictable, low to medium cost, handles messy input well. AI agent: the AI picks the steps within your limits, less predictable, medium to high cost, handles messy input best" width="1600" height="1084" loading="lazy"></figure>
+      <p>Anthropic's own advice points the same way. It recommends "finding the simplest solution possible, and only increasing complexity when needed." It notes that agentic systems "often trade latency and cost for better task performance." That trade is worth it for some jobs. For most back-office work, it is not.</p>
+
+      <h2 id="s2">Which one fits each kind of task?</h2>
+      <p>Use this table as a first pass. Find the row closest to your task, then check the cost and risk before you decide.</p>
+      <div class="post-table"><table>
+        <thead><tr><th>Task type</th><th>Best fit</th><th>Running cost</th><th>Risk if it goes wrong</th></tr></thead>
+        <tbody>
+          <tr><td>Moving data between tools when something happens (new sale, new form, new booking)</td><td><a href="{{base}}services/automations/">Automation</a></td><td>Low: a platform plan and a few build hours</td><td>Low. Same steps every time, easy to test</td></tr>
+          <tr><td>Scheduled reports, reminders and follow-ups</td><td>Automation</td><td>Low</td><td>Low</td></tr>
+          <tr><td>Sorting or summarizing incoming emails, tickets and enquiries</td><td>AI workflow</td><td>Low to medium: one model call per item</td><td>Medium. AI can mislabel, so keep a review queue at first</td></tr>
+          <tr><td>Pulling fields out of invoices, forms and PDFs</td><td>AI workflow</td><td>Low to medium</td><td>Medium. Check totals before anything is posted</td></tr>
+          <tr><td>Drafting replies, quotes or posts for a person to approve</td><td>AI workflow</td><td>Low to medium</td><td>Low, because a person signs off</td></tr>
+          <tr><td>Answering customer questions using your policies and order data</td><td><a href="{{base}}services/ai-agents-workflows/">AI agent</a></td><td>Medium to high: many model calls per conversation</td><td>Medium to high. Needs clear limits and a handover to a person</td></tr>
+          <tr><td>Research, audits or intake where the steps change each time</td><td>AI agent</td><td>Medium to high</td><td>Medium. Keep a person on the final call</td></tr>
+          <tr><td>Refunds, payments, contract changes and anything you can't undo</td><td>Automation, or an agent that only proposes</td><td>Varies</td><td>High. Always require a person's approval</td></tr>
+        </tbody>
+      </table></div>
+      <p>Notice the pattern. The more a task changes from case to case, the further right it moves. The more a mistake would cost, the more you want fixed rules or a person in the loop.</p>
+
+      <h2 id="s3">When is an AI agent actually worth it?</h2>
+      <p>OpenAI's guide says agents suit workflows where "traditional deterministic and rule-based approaches fall short." It names three signs, and they make a useful test:</p>
+      <div class="post-box">
+        <span class="post-box__t">Three signs a job needs an agent</span>
+        <ol>
+          <li><b>It needs judgment.</b> The work has exceptions and context, like deciding whether a refund request is fair. OpenAI uses refund approval as its example.</li>
+          <li><b>The rules have become a mess.</b> You have tried to write rules for it and they keep breaking or growing. OpenAI's example is vendor security reviews.</li>
+          <li><b>It runs on unstructured input.</b> The job means reading documents, emails or chat and working out what they mean, like a home insurance claim.</li>
+        </ol>
+      </div>
+      <p>If your task has none of these, OpenAI's own advice is that "a deterministic solution may suffice." In plain words: use automation. If it has one, an AI workflow usually covers it. If it has two or three and the job happens often, an agent starts to earn its keep.</p>
+      <p>There is also a reality check. In June 2025, <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener">Gartner predicted</a> that over 40% of agentic AI projects will be canceled by the end of 2027, "due to escalating costs, unclear business value or inadequate risk controls." It also estimated that only about 130 of the thousands of vendors calling themselves agentic are the real thing. Plenty of "AI agents" on the market are chatbots or old-style automation with a new label.</p>
+
+      <div class="post-cta">
+        <p><b>Want your jobs ranked before anything is built?</b> Our two-week Discovery Sprint maps where AI would save you time or money and ends in a ranked roadmap you keep, whether or not you hire us. It costs $990.</p>
+        <a class="btn btn--gold btn--sm" href="{{base}}how-we-work/">See how we work</a>
+      </div>
+
+      <h2 id="s4">What do the three options look like in real workflows?</h2>
+      <p>Here are three common business workflows drawn as simple flows. They are worked examples to show the pattern, not client projects.</p>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/ai-agents-vs-automation-flows.webp" alt="Three workflows drawn as flows. Automation: invoice paid, create the payment record, email the receipt, post a team note. AI workflow: contact form submitted, AI tags it as sales, support or spam, rules route it, the right person replies. AI agent: customer reports a damaged order, the agent looks up the order and policy, decides to answer, replace or refund, and a person approves refunds over a limit" width="1600" height="876" loading="lazy"></figure>
+      <p><b>Take a typical invoice workflow.</b> A customer pays online. The payment record goes into your accounting tool, the customer gets a receipt and the team gets a note in chat. Nothing here needs judgment, so plain automation is right. Adding AI would only add cost and a new way to fail. If you are choosing a platform for this kind of job, our <a href="{{base}}blog/n8n-vs-zapier-vs-make/">n8n vs Zapier vs Make comparison</a> covers how each one bills you.</p>
+      <p><b>Now take a typical contact form.</b> Messages arrive in every shape: real leads, support questions, sales pitches and spam. Rules based on keywords miss half of them. An AI step reads each message and tags it, then fixed rules send it to the CRM, the helpdesk or the bin. A person still replies, with a short summary waiting for them. This is an AI workflow, and it is the sweet spot for most small teams.</p>
+      <p><b>Finally, take a typical online store's support chat.</b> A customer writes that their order arrived damaged. The right answer depends on the order, the photos, the delivery date and your returns policy. An agent can look all of that up, then answer, send a replacement or offer a refund. Refunds over a limit you set go to a person to approve. This is where an agent beats fixed rules, because no two conversations follow the same path.</p>
+
+      <h2 id="s5">How much does each option cost?</h2>
+      <p>There are two costs: building it and running it.</p>
+      <p><b>Building.</b> On our plans, a first automation or a simple website chat agent fits <a href="{{base}}pricing/">AI Starter at $999 a month</a> for 25 team hours. A new automation connecting your CRM and invoicing is a typical month on AI Partner ($2,499 for 70 hours). An AI agent built deep into your customer journey is the kind of work our AI Team plan ($4,999 for 150 hours) covers. Every plan starts with a three-month minimum.</p>
+      <p><b>Running.</b> Automation platforms charge a monthly plan. AI adds model usage, billed by the token (roughly, pieces of words). An agent calls the model many times per task and re-reads the conversation at every step, so its bill grows much faster than a single AI step.</p>
+      <p>To show the scale, here is an illustration using <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener">Anthropic's listed API prices</a> (accessed December 25, 2026). The token counts are assumptions, not measurements.</p>
+      <ul>
+        <li><b>One AI step that tags an email.</b> Say 1,000 input tokens and 50 output tokens on Claude Haiku 5.5, at $0.10 and $0.50 per million. That is about $0.0001 per email.</li>
+        <li><b>One agent conversation.</b> Say 20,000 input tokens and 2,000 output tokens across its steps on Claude Sonnet 5.6, at $2 and $10 per million. That is about $0.06 per conversation.</li>
+      </ul>
+      <p>Both are small numbers, but the agent costs several hundred times more per task. At thousands of tasks a month, that gap matters. It is also why cost shows up in surveys. In <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">McKinsey's State of AI 2026</a> (August 2026), about one in ten respondents said costs had held back their use of AI agents. On our plans, model usage is billed at cost with no markup, so you see exactly what each agent spends.</p>
+      <p>Adoption is real, though, especially in bigger firms. The same McKinsey survey found 40% of respondents at large organizations scaling AI agents, up from 27% a year earlier, while smaller organizations stayed at about 22%. For a small business, that gap is a reason to be choosy, not to rush.</p>
+
+      <h2 id="s6">How do you keep an AI agent under control?</h2>
+      <p>Treat an agent like a new hire on probation. It gets access to what it needs, nothing more, and someone checks the big decisions until it has earned trust. OpenAI's guide recommends human oversight for actions that are "sensitive, irreversible, or have high stakes," such as canceling orders, large refunds or payments, and a handover when the agent fails to understand the customer after several tries.</p>
+      <p>When we build agents, the guardrails are designed before the build starts. We decide what the agent may do alone, what needs approval and when it hands over to a person with the full conversation attached. Every AI system we ship has <a href="{{base}}how-we-work/">clear limits, human approval where it matters and logs of every action</a>. If your agent needs to reach your CRM or database, an <a href="{{base}}blog/what-is-an-mcp-server/">MCP server</a> or a direct <a href="{{base}}services/custom-software/integrations/">API integration</a> gives it access in a way you control.</p>
+      <p>A simple checklist before any agent goes live:</p>
+      <ul>
+        <li>Can it only reach the tools and data this job needs?</li>
+        <li>Does every action it can't undo need a person's approval?</li>
+        <li>Is there a limit on retries before it hands over?</li>
+        <li>Is every action logged, so you can see why it did what it did?</li>
+        <li>Has it been tested on real past cases before it meets customers?</li>
+      </ul>
+      <p>For the wider picture of where AI fits in a small business, start with our <a href="{{base}}blog/ai-automation-for-small-business/">complete guide to AI automation for small business</a>.</p>
+
+      <h2 id="s7">Key takeaways</h2>
+      <ul>
+        <li>Automation follows rules you set. An AI agent decides its own steps toward a goal.</li>
+        <li>An AI workflow, with fixed steps and one AI step, is the best fit for most small business jobs.</li>
+        <li>Use an agent only when a job needs judgment, has rules that keep breaking or runs on messy input, and happens often.</li>
+        <li>Agents cost more per task and are harder to test. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027.</li>
+        <li>Keep a person in charge of anything sensitive or hard to undo, and log every action.</li>
+      </ul>
+
+      <div class="post-sources">
+        <span class="post-box__t">Sources cited</span>
+        <ol>
+          <li><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">Anthropic, Building effective agents</a> (December 19, 2024)</li>
+          <li><a href="https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/" target="_blank" rel="noopener">OpenAI, A practical guide to building AI agents</a> (January 15, 2026)</li>
+          <li><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener">Gartner, Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027</a> (June 25, 2025)</li>
+          <li><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">McKinsey, The state of AI in 2026: On the road to ROI</a> (August 25, 2026)</li>
+          <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener">Anthropic, Claude API pricing</a> (accessed December 25, 2026)</li>
+          <li><a href="{{base}}pricing/">Cookies Encode, Plans and pricing</a> and <a href="{{base}}how-we-work/">How we work</a> (December 2026)</li>
+        </ol>
+      </div>
+    </article>
+    <aside class="post-side">
+      <div class="post-side__card"><span class="post-side__t">In this article</span><ol><li><a href="#s0">Agent vs automation</a></li><li><a href="#s1">The AI workflow option</a></li><li><a href="#s2">Which fits each task</a></li><li><a href="#s3">When an agent is worth it</a></li><li><a href="#s4">Three real workflows</a></li><li><a href="#s5">What each costs</a></li><li><a href="#s6">Keeping agents under control</a></li></ol></div>
+      <div class="post-side__card post-side__card--dark"><span class="post-side__t">Related services</span><a class="post-side__link" href="{{base}}services/ai-agents-workflows/">AI agents and workflows <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="post-side__link" href="{{base}}services/automations/">Workflow automation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation</a></div>
+    </aside>
+  </div>
+</section>
+<section class="section plate mist">
+  <div class="container faq">
+    <div class="faq__side">
+      <span class="label">Questions</span>
+      <h2>Questions people ask.</h2>
+      <p class="lead">Short answers to the questions business owners ask us most about agents and automation.</p>
+      <div class="faq__card">
+        <span class="faq__card-icon"><svg aria-hidden="true"><use href="#i-handshake"/></svg></span>
+        <h3>Still have questions?</h3>
+        <p>Book a free consultation and get straight answers for your business.</p>
+        <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+<details open><summary><span>What is the difference between an AI agent and automation?</span><i aria-hidden="true"></i></summary><div class="answer">Automation follows fixed steps that you set once, so the same trigger always leads to the same actions. An AI agent is given a goal and a set of tools, and an AI model decides which steps to take until the job is done. Automation is predictable. An agent is flexible.</div></details>
+<details><summary><span>Is an AI agent better than automation?</span><i aria-hidden="true"></i></summary><div class="answer">Not by default. An agent handles messy, changing work better, but it costs more to run, is harder to test and can make mistakes that compound. For tasks that follow the same steps every time, plain automation is cheaper and more reliable.</div></details>
+<details><summary><span>Should a small business start with an AI agent?</span><i aria-hidden="true"></i></summary><div class="answer">Usually not. Start by automating the repetitive steps, then add an AI step where the work involves reading or writing text. Move to an agent only for jobs that need judgment and change from case to case, such as customer questions about orders.</div></details>
+<details><summary><span>How much does an AI agent cost to run?</span><i aria-hidden="true"></i></summary><div class="answer">It depends on the AI model and how many steps each task takes, because an agent calls the model many times. As an illustration, a task using 20,000 input and 2,000 output tokens on Claude Sonnet 5.6 costs about $0.06 at Anthropic's listed prices. A single AI step in a workflow often costs a small fraction of a cent.</div></details>
+<details><summary><span>Are AI agents safe to let loose on customer data?</span><i aria-hidden="true"></i></summary><div class="answer">They can be, with limits. Give the agent only the tools and data it needs, require a person to approve anything sensitive or hard to undo, such as refunds or payments, and log every action. A good agent hands over to a person when it is unsure instead of guessing.</div></details>
+<details><summary><span>How long does it take to build an AI agent?</span><i aria-hidden="true"></i></summary><div class="answer">Our agent builds usually follow a four-week path: map the job in week one, design the guardrails in weeks one and two, then build and test on real past conversations in weeks two to four. After launch we watch it closely and tune it monthly.</div></details>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container">
+    <div class="sec-head"><div><span class="label">Keep reading</span><h2>More on AI for business.</h2></div></div>
+    <div class="post-grid"><a class="post-card reveal" href="{{base}}blog/ai-automation-for-small-business/"><span class="post-card__cat">AI for business</span><h3>AI automation for small business: the complete guide for 2027</h3><p>What to automate first, what it costs, how to keep it safe and a 30-day rollout plan.</p><span class="post-card__meta">11 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d1" href="{{base}}blog/n8n-vs-zapier-vs-make/"><span class="post-card__cat">Automation</span><h3>n8n vs Zapier vs Make: which automation tool fits your business?</h3><p>A plain-English comparison of n8n, Zapier and Make: how each one bills you, where each one shines and which to pick for your business.</p><span class="post-card__meta">8 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d2" href="{{base}}blog/what-is-an-mcp-server/"><span class="post-card__cat">AI for business</span><h3>What is an MCP server, and does your business need one?</h3><p>MCP servers let AI assistants like Claude and ChatGPT safely use your CRM, database and tools. What they are, how they work and when a business needs one.</p><span class="post-card__meta">7 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a></div>
+  </div>
+</section>
+<section class="section cta-band plate">
+  {{bitfield:33:64:22}}
+  <div class="container cta-band__inner">
+    <div class="reveal">
+      <span class="label">Start here. Growth, encoded.</span>
+      <h2>Ready to automate the right way?</h2>
+      <p class="hero__text">Book a free consultation. In 30 minutes we'll look at the jobs eating your team's time and tell you which need simple rules, which need an AI step and which need an agent. Plans start at $999 a month.</p>
+    </div>
+    <div class="cta-band__side reveal d1">
+      <div class="cta-band__who"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="72" height="72" ><div><b>Nakul Chandra</b><span>Founder, 15+ years in AI, automation and product building</span></div></div>
+      <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>

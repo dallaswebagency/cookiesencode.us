@@ -20,8 +20,12 @@
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "9b5a192c9521df7da6d42ba236157d0d",
-  "lastmod": "2026-12-24"
+  "hash": "7a3bc65f63be7147a838dd2367fda05e",
+  "lastmod": "2026-12-25"
+ },
+ "blog/ai-agents-vs-automation/": {
+  "hash": "3148f812d952c3d9abc985318e2d6a6e",
+  "lastmod": "2026-12-25"
  },
  "blog/ai-automation-for-small-business/": {
   "hash": "5e09c82f923bd34662d72cea4a1a2db5",
@@ -104,8 +108,8 @@
   "lastmod": "2026-12-21"
  },
  "services/ai-agents-workflows/": {
-  "hash": "b819ecbf1323d946905fb085c286ea90",
-  "lastmod": "2026-12-21"
+  "hash": "f3d9dacd85ec64fb0b00fd9b1886930b",
+  "lastmod": "2026-12-25"
  },
  "services/ai-automation/": {
   "hash": "c0a58ee5c4605e6080374e0234a579d5",
