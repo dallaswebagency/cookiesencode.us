@@ -20,8 +20,8 @@
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "7a3bc65f63be7147a838dd2367fda05e",
-  "lastmod": "2026-12-25"
+  "hash": "0c504001d158ce2382200cf1824950a2",
+  "lastmod": "2026-12-26"
  },
  "blog/ai-agents-vs-automation/": {
   "hash": "3148f812d952c3d9abc985318e2d6a6e",
@@ -70,6 +70,10 @@
  "blog/white-label-ai-for-agencies/": {
   "hash": "91953fe91fd5e20ae313d982b6247f9e",
   "lastmod": "2026-12-21"
+ },
+ "blog/zapier-alternatives/": {
+  "hash": "7915687068c7c06844d5bebaa895ae9c",
+  "lastmod": "2026-12-26"
  },
  "book-a-call/": {
   "hash": "2dc8f688cb13d2870c166f8149198c97",
@@ -128,8 +132,8 @@
   "lastmod": "2026-12-21"
  },
  "services/automations/": {
-  "hash": "07349c151fdab9565089ddba0325ace8",
-  "lastmod": "2026-12-21"
+  "hash": "ed8fca3e92a1ccc5d5daf78b92c66f4b",
+  "lastmod": "2026-12-26"
  },
  "services/custom-software/": {
   "hash": "2487582f19052d9d94f99ca702b7dffd",
