@@ -1,194 +1,202 @@
 {
  "": {
-  "hash": "244ef96c4cee2b47549fc1b2fd510072",
+  "hash": "cf0799cf8777bb01ca232b105258e38c",
   "lastmod": "2026-12-21"
  },
  "about/": {
-  "hash": "e9fe24ef3b83232cdcdcdcbd9efa8a67",
+  "hash": "d1e8e9cd919a23fb97d623151f303388",
   "lastmod": "2026-12-21"
  },
  "agency-partners/": {
-  "hash": "d396bd02e12b84a37d2bf20aaa1f8f54",
+  "hash": "bed9aeed49b96b80bd687e2397d973cf",
   "lastmod": "2026-12-21"
  },
  "agency-partners/white-label-ai/": {
-  "hash": "0e36882ad0ddb5d99bc108d67b0722bd",
+  "hash": "08b11c9b31507aed22ef4bf850f30656",
   "lastmod": "2026-12-21"
  },
  "ai-use-cases/": {
-  "hash": "11d5cb7a5c91c1d888707145a103867c",
+  "hash": "6bb0ffb44f70baa85c71a36ff653cd49",
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "0c504001d158ce2382200cf1824950a2",
+  "hash": "ddacc46e425852255a514265cf1e27ef",
   "lastmod": "2026-12-26"
  },
  "blog/ai-agents-vs-automation/": {
-  "hash": "3148f812d952c3d9abc985318e2d6a6e",
+  "hash": "474dd761c958ee735d9590df75811bd4",
   "lastmod": "2026-12-25"
  },
  "blog/ai-automation-for-small-business/": {
-  "hash": "5e09c82f923bd34662d72cea4a1a2db5",
+  "hash": "7aaefde8c3a0bfe9716b9cf17a36257c",
   "lastmod": "2026-12-21"
  },
  "blog/ai-chatbot-cost-small-business/": {
-  "hash": "b2d63c056b9df316d7a297cd18319131",
+  "hash": "e66dfb42bf9d7917a2e139b3eb485e10",
   "lastmod": "2026-12-21"
  },
  "blog/claim-your-business-on-chatgpt/": {
-  "hash": "e05ddb0dd044cd7a6c65175a0f2b514b",
+  "hash": "b0106f05018a7be634c02e7aae883139",
   "lastmod": "2026-12-21"
  },
  "blog/custom-software-development-cost/": {
-  "hash": "c600e58ca4847c958c74ae821e47eca0",
+  "hash": "c082388ef0c9ac7144bc874f321d8d76",
   "lastmod": "2026-12-22"
  },
  "blog/dallas-web-agency-is-now-cookies-encode/": {
-  "hash": "4b7fde92dc9a6869e73f3a61b7fe4416",
+  "hash": "b0df9f82652bed50ee5ae5d0a133f06e",
   "lastmod": "2026-12-21"
  },
  "blog/generative-engine-optimization-geo/": {
-  "hash": "ce0b14f1b1c1e67110fe335da2871472",
+  "hash": "16db47d3a7e3f117c5f499f43179246f",
   "lastmod": "2026-12-21"
  },
  "blog/get-cited-in-google-ai-overviews/": {
-  "hash": "fd69dd8cdc38d1f2416cf4287396d7d9",
+  "hash": "399472ccf5c6fe4434ab18ebc689fe90",
   "lastmod": "2026-12-23"
  },
  "blog/mvp-development-cost/": {
-  "hash": "407974ebbbd2c3888a13099718fa443d",
+  "hash": "47b6a06bb3585ba0bd265d4648545561",
   "lastmod": "2026-12-24"
  },
  "blog/n8n-vs-zapier-vs-make/": {
-  "hash": "cbd175cbfa2139a0d058d6b7e0c79880",
+  "hash": "71ef6ebd959948992804f1c65841ef35",
   "lastmod": "2026-12-21"
  },
  "blog/what-is-an-mcp-server/": {
-  "hash": "5cfe7477c70e5396e83047defb40b6ac",
+  "hash": "44908978ca92cb2804cc9b5533af105c",
   "lastmod": "2026-12-21"
  },
  "blog/white-label-ai-for-agencies/": {
-  "hash": "91953fe91fd5e20ae313d982b6247f9e",
+  "hash": "304d436239ec1e9a1e4f739f9addc6eb",
   "lastmod": "2026-12-21"
  },
  "blog/zapier-alternatives/": {
-  "hash": "7915687068c7c06844d5bebaa895ae9c",
+  "hash": "aab93005e13c988356386013c72ac536",
   "lastmod": "2026-12-26"
  },
  "book-a-call/": {
-  "hash": "2dc8f688cb13d2870c166f8149198c97",
+  "hash": "8ed1e80a6593e26c13cb4e3780774738",
   "lastmod": "2026-12-21"
  },
  "careers/": {
-  "hash": "964618538e5b1d1ec6fc3047b554364a",
+  "hash": "1e74a775b49cdda031eb374f10e7d6cb",
   "lastmod": "2026-12-21"
  },
+ "case-studies/": {
+  "hash": "66e66e7ce5bf1a3724e7c00c52f567f6",
+  "lastmod": "2026-12-27"
+ },
+ "case-studies/cleaning-booking-platform/": {
+  "hash": "8d791e0a96e949b7c935cab7aa25a4a3",
+  "lastmod": "2026-12-27"
+ },
  "contact/": {
-  "hash": "65117a9a95c315ac998c34955b88e05d",
+  "hash": "7aa676c09615a265a3febb14a105ebdb",
   "lastmod": "2026-12-21"
  },
  "faqs/": {
-  "hash": "604068367c8aef41670b1a142ecac515",
+  "hash": "8b5696ae9a7095765c17119b6ef5e575",
   "lastmod": "2026-12-21"
  },
  "hire-a-team/": {
-  "hash": "4706337e5b7bb66ea6a3ac3b4b5b10b1",
+  "hash": "d36182949be7e00124cc60c714bb8003",
   "lastmod": "2026-12-21"
  },
  "how-we-work/": {
-  "hash": "50d10f3fad49eafa52a359d5aff46583",
+  "hash": "e574173e1963e75ce3606065662390e0",
   "lastmod": "2026-12-21"
  },
  "pricing/": {
-  "hash": "d5729f5871d659d0ff3c71533fc378e7",
+  "hash": "96720957997feb97655f9be67bf8731a",
   "lastmod": "2026-12-21"
  },
  "privacy-policy/": {
-  "hash": "be4a4308cb49f9a245c1f461ea4e997d",
+  "hash": "111e3abd622eddf32f7a0a4557201043",
   "lastmod": "2026-12-21"
  },
  "services/": {
-  "hash": "2e96ff7218e28e2e3d05a401f5288241",
+  "hash": "6338eb4d27eada734649fcfd2aaa5790",
   "lastmod": "2026-12-21"
  },
  "services/ai-agents-workflows/": {
-  "hash": "f3d9dacd85ec64fb0b00fd9b1886930b",
+  "hash": "aabce0ee666191d88f3e0a70fa750b32",
   "lastmod": "2026-12-25"
  },
  "services/ai-automation/": {
-  "hash": "c0a58ee5c4605e6080374e0234a579d5",
+  "hash": "b76a9cc4d8a8d53964593e231add273d",
   "lastmod": "2026-12-21"
  },
  "services/ai-automation/chatbots/": {
-  "hash": "4a7a9c750d1149868665207b9a6b003d",
+  "hash": "756f4a85e23b554f2fa4b0bac329afa9",
   "lastmod": "2026-12-21"
  },
  "services/ai-automation/mcp-servers/": {
-  "hash": "3839fa3bb0a78718845eb5307f30b189",
+  "hash": "237afe9748bdec926492b4e1d4a1c905",
   "lastmod": "2026-12-21"
  },
  "services/ai-products-mvps/": {
-  "hash": "8793f4bc81ad0bc1f70dc41430579ea4",
+  "hash": "803395363e7e44182c558dbdaa5f16b5",
   "lastmod": "2026-12-21"
  },
  "services/automations/": {
-  "hash": "ed8fca3e92a1ccc5d5daf78b92c66f4b",
+  "hash": "1e9cb9ef4890046187f1e347c2ed908f",
   "lastmod": "2026-12-26"
  },
  "services/custom-software/": {
-  "hash": "2487582f19052d9d94f99ca702b7dffd",
+  "hash": "c4c94877658888d78683742ba6fc8669",
   "lastmod": "2026-12-22"
  },
  "services/custom-software/integrations/": {
-  "hash": "47171fd5ad4946a99534bab0e69397d3",
+  "hash": "5f1e3f731963d64f802ac4933691bde3",
   "lastmod": "2026-12-21"
  },
  "services/custom-software/mobile-apps/": {
-  "hash": "0e25ab06dc717be90278f3ccb7128ebe",
+  "hash": "110f65058c64be5ab19d68972204d58d",
   "lastmod": "2026-12-21"
  },
  "services/custom-software/saas-mvp/": {
-  "hash": "e1c9283b7db4003028efd754dd3bbfdc",
-  "lastmod": "2026-12-24"
+  "hash": "8eb2ab5be04f1335663efb4b350a3acb",
+  "lastmod": "2026-12-27"
  },
  "services/custom-software/web-apps/": {
-  "hash": "ff186cee20b9bb29139111861b89c2c5",
-  "lastmod": "2026-12-21"
+  "hash": "c21d918438b0f5ff2de3d01f221f50aa",
+  "lastmod": "2026-12-27"
  },
  "services/custom-software/wordpress-shopify/": {
-  "hash": "2135bb1ddd84148bde9f463c02372b6e",
+  "hash": "c3ff3b6cc7eb7631f56a59ea0aa29084",
   "lastmod": "2026-12-21"
  },
  "services/digital-growth/": {
-  "hash": "941cec61ba075e09a1b208a3b10787bd",
+  "hash": "00130a069bc5a8b30daab4936461f473",
   "lastmod": "2026-12-21"
  },
  "services/digital-growth/ai-seo-geo/": {
-  "hash": "8a6b95a7bfa76fe6080d9bd03ebd9078",
+  "hash": "371793581df19a822514066f246327a1",
   "lastmod": "2026-12-23"
  },
  "services/digital-growth/conversion/": {
-  "hash": "927b0d551827e5caa10b0a9a6eb1c8c2",
+  "hash": "125fa85fbea21d91f36f94854a37c0df",
   "lastmod": "2026-12-21"
  },
  "services/digital-growth/local-seo/": {
-  "hash": "f29f0ac2434323fd65c84e6ef10af349",
+  "hash": "7191f77930648aa92f1ac2f18059119e",
   "lastmod": "2026-12-21"
  },
  "services/digital-growth/paid-ads/": {
-  "hash": "82e03bba54fde2f713fb725b59c355ee",
+  "hash": "8e353836e4bf5c9706024ddbda5e4118",
   "lastmod": "2026-12-21"
  },
  "services/support-consulting/": {
-  "hash": "1b279f896e081f6c115a3ffe4efc8c44",
+  "hash": "038c8d70aa825e5298f8498f68f8d985",
   "lastmod": "2026-12-21"
  },
  "terms/": {
-  "hash": "499515e650a7dd9a5d5e79b13ab261f9",
+  "hash": "734ff8ee1a3a898fb143c63cfdfd9247",
   "lastmod": "2026-12-21"
  },
  "testimonials/": {
-  "hash": "d246d323473b3856c0fa258551b26d7e",
+  "hash": "adab5ea99e3fa6d31178cdc4412cbb49",
   "lastmod": "2026-12-21"
  }
 }

@@ -30,7 +30,7 @@ HEAD = """<!DOCTYPE html>
   <meta name="description" content="{description}">
   <link rel="canonical" href="{url}">
   <meta name="theme-color" content="#10141F">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{ogtype}">
   <meta property="og:site_name" content="Cookies Encode">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
@@ -42,7 +42,7 @@ HEAD = """<!DOCTYPE html>
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{description}">
-  <meta name="twitter:image" content="{site}{ogimg}">{robots}
+  <meta name="twitter:image" content="{site}{ogimg}">{extra}{robots}
   <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
   <link rel="preload" href="{base}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{base}assets/css/main.css?v={ver}">
@@ -79,7 +79,7 @@ ORG = {
 SERVICE_PREFIXES = ("services/", "agency-partners/white-label-ai/")
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
-    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "testimonials": "Testimonials"}
+    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "case-studies": "Case studies", "testimonials": "Testimonials"}
 
 
 def bitfield(seed, cols, rows):
@@ -133,7 +133,13 @@ def build_page(src):
     footer = (SRC / "partials/footer.html").read_text()
 
     robots = '\n  <meta name="robots" content="noindex, follow">' if meta.get("noindex") else ""
-    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER, ogimg=meta.get("image", "assets/img/og-cover.png"))
+    # Optional per-page social tags: "image_alt" and "published" (YYYY-MM-DD)
+    extra = ""
+    if meta.get("image_alt"):
+        extra += f'\n  <meta property="og:image:alt" content="{meta["image_alt"]}">\n  <meta name="twitter:image:alt" content="{meta["image_alt"]}">'
+    if meta.get("published"):
+        extra += f'\n  <meta property="article:published_time" content="{meta["published"]}">\n  <meta property="article:modified_time" content="{meta.get("modified", meta["published"])}">'
+    html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema, site=SITE, robots=robots, ver=VER, ogimg=meta.get("image", "assets/img/og-cover.png"), ogtype=meta.get("og_type", "website"), extra=extra)
     html += sprite + header + '<main id="main">\n' + body + "</main>\n" + footer
     html += f'<script src="{base}assets/js/analytics.js?v={VER}" defer></script>\n<script src="{base}assets/js/main.js?v={VER}" defer></script>\n<script src="{base}assets/js/chat.js?v={VER}" defer></script>\n</body>\n</html>\n'
 
@@ -170,14 +176,14 @@ def write_sitemap():
         if not rec or rec["hash"] != h:
             rec = dates[meta["path"]] = {"hash": h, "lastmod": date.today().isoformat()}
         urls.append(f"  <url><loc>{SITE}{meta['path']}</loc><lastmod>{rec['lastmod']}</lastmod><priority>{pr}</priority></url>")
-        sec = "Blog" if meta["path"].startswith("blog/") and meta["path"] != "blog/" else "Services" if meta["path"].startswith(SERVICE_PREFIXES) else "Company"
+        sec = "Case studies" if meta["path"].startswith("case-studies/") else "Blog" if meta["path"].startswith("blog/") and meta["path"] != "blog/" else "Services" if meta["path"].startswith(SERVICE_PREFIXES) else "Company"
         if meta["path"] not in ("privacy-policy/", "terms/"):
             llms.setdefault(sec, []).append(f"- [{meta['title'].split(' | ')[0]}]({SITE}{meta['path']}): {meta['description']}")
     dates_file.write_text(json.dumps(dates, indent=1, sort_keys=True) + "\n")
     intro = ("# Cookies Encode\n\n> Cookies Encode (formerly Dallas Web Agency) is a monthly AI and custom software team for small and mid-sized businesses, "
              "startups and agencies. We build AI agents, automations, chatbots, MCP servers and custom software, and run AI SEO, GEO and paid ads. "
              "Monthly plans start at $999. Based in Dallas, Texas, serving North America, Europe and Australia. Contact: nc@cookiesencode.us\n\n")
-    (ROOT / "llms.txt").write_text(intro + "".join(f"## {k}\n\n" + "\n".join(v) + "\n\n" for k, v in [(k, llms[k]) for k in ("Services", "Company", "Blog") if k in llms]))
+    (ROOT / "llms.txt").write_text(intro + "".join(f"## {k}\n\n" + "\n".join(v) + "\n\n" for k, v in [(k, llms[k]) for k in ("Services", "Case studies", "Company", "Blog") if k in llms]))
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
                "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot", "Bingbot", "Applebot", "Applebot-Extended",

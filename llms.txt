@@ -25,6 +25,11 @@
 - [Google Ads & Meta Ads Management](https://cookiesencode.us/services/digital-growth/paid-ads/): Google and Meta Ads managed on cost per lead, not clicks. Proper tracking, tight targeting and monthly reporting you can actually understand.
 - [Software Support & AI Consulting](https://cookiesencode.us/services/support-consulting/): Monitoring, updates, fixes and straight technology advice for your websites, apps and automations. One monthly plan, a named lead and fast response times.
 
+## Case studies
+
+- [AI and Custom Software Case Studies](https://cookiesencode.us/case-studies/): Real projects from the Cookies Encode team: what the client needed, what we built with AI, how long it took and what it changed for the business.
+- [Cleaning Booking Software Case Study](https://cookiesencode.us/case-studies/cleaning-booking-platform/): How Cookies Encode used AI to build a booking platform for Maid Green's 9 cleaning offices in 5 working days, against a 32-week standard estimate.
+
 ## Company
 
 - [About Cookies Encode, Formerly Dallas Web Agency](https://cookiesencode.us/about/): Cookies Encode, formerly Dallas Web Agency, is an AI, software and growth team founded by Nakul Chandra with 15+ years of solving business problems.
