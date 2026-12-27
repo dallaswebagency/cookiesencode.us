@@ -12,16 +12,16 @@
   "lastmod": "2026-12-21"
  },
  "agency-partners/white-label-ai/": {
-  "hash": "08b11c9b31507aed22ef4bf850f30656",
-  "lastmod": "2026-12-21"
+  "hash": "fff094786ba00e5535cbf4bab50d5bea",
+  "lastmod": "2026-12-27"
  },
  "ai-use-cases/": {
   "hash": "6bb0ffb44f70baa85c71a36ff653cd49",
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "ddacc46e425852255a514265cf1e27ef",
-  "lastmod": "2026-12-26"
+  "hash": "c54e0177a563b9adffaf3e9359a38156",
+  "lastmod": "2026-12-27"
  },
  "blog/ai-agents-vs-automation/": {
   "hash": "474dd761c958ee735d9590df75811bd4",
@@ -62,6 +62,10 @@
  "blog/n8n-vs-zapier-vs-make/": {
   "hash": "71ef6ebd959948992804f1c65841ef35",
   "lastmod": "2026-12-21"
+ },
+ "blog/price-white-label-ai-services/": {
+  "hash": "ff29c7838eb9344b383a056a510837ae",
+  "lastmod": "2026-12-27"
  },
  "blog/what-is-an-mcp-server/": {
   "hash": "44908978ca92cb2804cc9b5533af105c",
