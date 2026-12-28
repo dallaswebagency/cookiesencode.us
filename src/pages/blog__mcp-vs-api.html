@@ -1,0 +1,241 @@
+<!--meta {
+  "title": "MCP vs API: Do You Need an MCP Server? | Cookies Encode",
+  "description": "MCP vs API explained for business owners: a side-by-side table, when an MCP server is overkill, what it costs to run and how both connect to the same system.",
+  "path": "blog/mcp-vs-api/",
+  "image": "assets/img/blog/mcp-vs-api.png",
+  "nav": "company",
+  "crumb": "MCP vs API",
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "headline": "MCP vs API: do you need an MCP server or an integration?",
+      "description": "MCP vs API explained for business owners: a side-by-side table, when an MCP server is overkill, what it costs to run and how both connect to the same system.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "author": {"@type": "Person", "name": "Nakul Chandra", "url": "https://www.linkedin.com/in/nakulchandra/"},
+      "publisher": {"@id": "https://cookiesencode.us/#organization"},
+      "mainEntityOfPage": "https://cookiesencode.us/blog/mcp-vs-api/",
+      "image": "https://cookiesencode.us/assets/img/blog/mcp-vs-api.png",
+      "keywords": "mcp vs api, mcp server vs api integration, model context protocol, do i need an mcp server, mcp server for business, api integration"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is MCP replacing APIs?", "acceptedAnswer": {"@type": "Answer", "text": "No. Most MCP servers call an existing API behind the scenes. MCP adds a standard way for AI assistants to find and use those actions, with permissions and logs, so your API stays the foundation."}},
+        {"@type": "Question", "name": "Can I build an MCP server without an API?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A server can read a database or files directly. For most business systems, though, it is safer to go through the official API, because it already handles sign-in, limits and permissions."}},
+        {"@type": "Question", "name": "Which AI tools support MCP?", "acceptedAnswer": {"@type": "Answer", "text": "Claude supports MCP, and in December 2025 Anthropic said ChatGPT, Cursor, Gemini, Microsoft Copilot and Visual Studio Code had adopted it too. Many AI agent frameworks support it as well."}},
+        {"@type": "Question", "name": "Does an MCP server cost more than an API integration?", "acceptedAnswer": {"@type": "Answer", "text": "To build, a focused MCP server is a similar size of job to a solid integration. Ours are usually live in two to four weeks. To run, MCP costs more, because every request uses AI model tokens, while a plain integration only uses server time."}},
+        {"@type": "Question", "name": "When is an MCP server overkill?", "acceptedAnswer": {"@type": "Answer", "text": "When the job runs the same way every time and nobody will ask the AI questions about it. Fixed, high-volume work like syncing orders or sending lead alerts is cheaper and more reliable as a plain API integration."}},
+        {"@type": "Question", "name": "Can one system have both an API integration and an MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it is common. A CRM might have an integration that saves every web lead and an MCP server that lets the team ask Claude about those leads. Both use the same CRM API."}}
+      ]
+    }
+  ]
+} -->
+
+<section class="hero ph plate post-hero">
+  {{bitfield:47:64:30}}
+  <div class="container ph__inner">
+    <div class="reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span class="crumbs__sep">/</span><a href="{{base}}blog/">Blog</a><span class="crumbs__sep">/</span><span aria-current="page">AI for business</span></nav>
+      <span class="label">AI for business</span>
+      <h1>MCP vs API: do you need an MCP server or an integration?</h1>
+      <p class="post-meta"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="36" height="36"><span><b>Nakul Chandra</b>, Co-founder &amp; Account Director</span><span>Published 28 December 2026</span><span>9 min read</span></p>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container post">
+    <article class="prose post__body">
+      <p class="post__intro">You need an API integration when two systems should swap data the same way every time, like saving every web lead in your CRM. You need an MCP server when people or AI agents should be able to ask Claude or ChatGPT to look things up and take actions in that system on request. The two are not rivals. An MCP server usually sits on top of the API you already have, so the real question is whether you want AI in the loop.</p>
+
+      <div class="post-tldr">
+        <span class="post-tldr__t">TL;DR</span>
+        <ul>
+          <li>An API integration is fixed code that moves data the same way every time. An MCP server lets an AI assistant pick actions on request, inside limits you set.</li>
+          <li>Most MCP servers wrap an existing API. Adding MCP rarely means replacing an integration.</li>
+          <li>Use an integration for repeat, high-volume jobs. Use MCP when your team wants to ask questions and act from Claude, ChatGPT or an AI agent.</li>
+          <li>MCP has a running cost people miss. Anthropic measured about 55,000 tokens of tool descriptions for 58 tools across five servers, before any work starts.</li>
+          <li>If the job never changes and nobody will ask it questions, an MCP server is overkill.</li>
+        </ul>
+      </div>
+
+      <div class="post-cta">
+        <p><b>Not sure if your project needs an MCP server, an integration or both?</b> Bring the workflow to a free 30-minute call. We'll map it and tell you the simplest option that works, even if that means no MCP at all.</p>
+        <a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free call</a>
+      </div>
+
+      <h2 id="s0">What is the difference between MCP and an API?</h2>
+      <p>An API is how one piece of software asks another for data or actions. An integration is code a developer writes on top of that API. It runs when something happens, like a form being sent, and it follows the same steps every time.</p>
+      <p>MCP, short for Model Context Protocol, is an open standard for connecting AI apps to outside tools and data. The <a href="https://modelcontextprotocol.io/specification/latest" target="_blank" rel="noopener">MCP specification</a> describes three parts that talk using JSON-RPC 2.0 messages: hosts (the AI app, like Claude), clients (the connectors inside it) and servers (the services that provide context and capabilities). A server can offer tools, which the spec calls "functions for the AI model to execute," plus resources (data) and prompts (ready-made templates).</p>
+      <p>The big difference is who decides what happens. In an integration, a developer decides the steps in advance. With MCP, the AI model picks which tool to use at run time, based on what someone asked, and the server decides whether it is allowed.</p>
+
+      <h2 id="s1">How do MCP and APIs compare side by side?</h2>
+      <p>Here is the short version for a business owner. The left column is a classic integration. The right column is an MCP server that lets AI use the same system.</p>
+      <div class="post-table"><table>
+        <thead><tr><th>Question</th><th>API integration</th><th>MCP server</th></tr></thead>
+        <tbody>
+          <tr><td>Who uses it?</td><td>Your software, talking to other software</td><td>An AI assistant or agent, acting for a person</td></tr>
+          <tr><td>What starts it?</td><td>An event or a schedule, like a new form or a nightly sync</td><td>A request in plain words, like "which invoices are overdue?"</td></tr>
+          <tr><td>Who picks the steps?</td><td>A developer, in advance</td><td>The AI model, at run time, from the tools you allow</td></tr>
+          <tr><td>Same result every time?</td><td>Yes</td><td>Usually, but the AI can choose differently if the wording changes</td></tr>
+          <tr><td>Running cost</td><td>Server time, often tiny</td><td>AI model tokens on every request, plus hosting</td></tr>
+          <tr><td>Security model</td><td>Keys or sign-in scoped to one job</td><td>Sign-in scoped to the server, per-tool permissions, approvals and logs</td></tr>
+          <tr><td>Who can plug in?</td><td>Only the systems you wire together</td><td>Any MCP client your team uses, like Claude, ChatGPT or Cursor</td></tr>
+          <tr><td>Best for</td><td>Syncs, handoffs and high-volume repeat jobs</td><td>Questions, lookups and actions that change each time</td></tr>
+        </tbody>
+      </table></div>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/mcp-vs-api-flows.webp" alt="Two ways to connect the same CRM. API integration, a fixed path: a web form is submitted, your integration code runs steps a developer wrote in advance, it calls the CRM API, and the lead is saved and the rep gets a text, the same result every time. MCP server, where AI picks the path: someone asks Claude or ChatGPT a question, the AI chooses a tool from the tools you allow, the MCP server checks permissions and logs the request, then it calls the same CRM API. Both paths call the same API" width="1600" height="1205" loading="lazy"></figure>
+
+      <h2 id="s2">Isn't an MCP server just another API?</h2>
+      <p>In a way, yes. It is a layer on top of one. In most business builds, the MCP server calls the same API your integration would call. What it adds is the part an AI needs:</p>
+      <ul>
+        <li><b>Descriptions written for an AI,</b> so the model knows when each tool is the right one.</li>
+        <li><b>A standard way to discover those tools,</b> so any MCP-ready assistant can use them without custom code for each one.</li>
+        <li><b>One place for AI rules:</b> what the AI can read, what it can change, what needs a person's approval and what gets logged.</li>
+      </ul>
+      <p>So "MCP vs API" is a bit of a false choice. The honest question is: do we want an AI to use this API, or only our own code? If you are new to the idea, our <a href="{{base}}blog/what-is-an-mcp-server/">plain-English guide to MCP servers</a> covers the basics.</p>
+      <p>It is also no longer a bet on one vendor. In its <a href="https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation" target="_blank" rel="noopener">December 9, 2025 announcement</a>, Anthropic said there were more than 10,000 active public MCP servers and over 97 million monthly SDK downloads. It also said ChatGPT, Cursor, Gemini, Microsoft Copilot and Visual Studio Code had adopted MCP. The same day, MCP moved to the new Agentic AI Foundation, a directed fund under the Linux Foundation co-founded by Anthropic, Block and OpenAI.</p>
+
+      <h2 id="s3">When should you use an API integration?</h2>
+      <p>Use a plain integration when the job is the same every time and nobody needs to talk to it. Good examples:</p>
+      <ul>
+        <li>Every new website lead goes into the CRM and the on-call rep gets a text.</li>
+        <li>Online orders flow into your accounting tool each night.</li>
+        <li>A job marked complete creates an invoice and a review request.</li>
+        <li>Stock levels stay in sync between your store and your warehouse system.</li>
+      </ul>
+      <p>These jobs need to be predictable, cheap and easy to test. No AI model reads them, so there is no token bill and no chance the AI takes a different path on a busy Friday. Many can be built in a tool like n8n or Make before you need custom code. Our <a href="{{base}}blog/zapier-alternatives/">guide to Zapier alternatives</a> compares those options, and our <a href="{{base}}services/custom-software/integrations/">API integration service</a> covers the jobs that need real code.</p>
+
+      <h2 id="s4">When is an MCP server the better choice?</h2>
+      <p>Pick MCP when the request changes every time and a person, or an AI agent, is asking. These are the signs we look for:</p>
+      <ul>
+        <li><b>Your team copies data into AI chats.</b> If staff paste reports or customer records into ChatGPT, an MCP server lets the AI read the right data directly, with the right permissions.</li>
+        <li><b>The questions cut across records.</b> "Which quotes over $5,000 from last month have no follow-up booked?" is easy to ask and tedious to build a report for.</li>
+        <li><b>You want to act from the chat.</b> Creating a task, drafting a quote or updating a deal from inside Claude needs a safe way in.</li>
+        <li><b>Several AI tools need the same system.</b> One MCP server can serve Claude in the office, ChatGPT for the sales team and an AI agent that runs overnight.</li>
+        <li><b>You sell software.</b> A public MCP server lets your customers use your product from their own AI assistant.</li>
+      </ul>
+      <p>If the work is multi-step and runs on its own, you are really building an AI agent, and MCP is how that agent reaches your systems. Our post on <a href="{{base}}blog/ai-agents-vs-automation/">AI agents vs automation</a> helps you decide which one the job needs.</p>
+
+      <div class="post-cta">
+        <p><b>Already have an API and want Claude or ChatGPT to use it safely?</b> We build, host and look after MCP servers on the same monthly plan as the rest of your work, from $999 a month. See what each plan includes.</p>
+        <a class="btn btn--gold btn--sm" href="{{base}}pricing/">See plans and pricing</a>
+      </div>
+
+      <h2 id="s5">When is an MCP server overkill?</h2>
+      <p>An MCP server is overkill when nobody will ever ask the AI a question about that system. Here are the five checks we run before recommending one:</p>
+      <div class="post-box">
+        <span class="post-box__t">Five signs you should skip MCP for now</span>
+        <ol>
+          <li><b>The job is a fixed pipe.</b> If data moves from A to B the same way every time, a plain integration is cheaper and more reliable.</li>
+          <li><b>Volume is high and the result must be exact.</b> Payroll, invoices and nightly syncs of thousands of records should not depend on a model picking steps.</li>
+          <li><b>Only one app will ever use it.</b> If you only want AI inside one product you control, calling your API from that app's own code may be enough.</li>
+          <li><b>The data is not ready.</b> An AI answers confidently from duplicates and stale records. Clean the data first.</li>
+          <li><b>Nobody owns it.</b> An MCP server is software. It needs updates, monitoring and a regular review of who can do what.</li>
+        </ol>
+      </div>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/mcp-vs-api-overkill.webp" alt="Decision checklist: is an MCP server overkill? 1. Does the job run the same way every time? If yes, API integration. 2. Is it high volume, or must it be exact? If yes, API integration. 3. Will people ask it new questions in plain words? If yes, MCP server. 4. Should several AI tools or agents use it? If yes, MCP server. 5. Is the data clean, and does someone own the server? If no, fix that first. Mostly API integration answers means MCP is overkill for now. A mix means build the integration first, then add a small MCP server on the same API" width="1600" height="1274" loading="lazy"></figure>
+
+      <h2 id="s6">What does MCP cost to run that an API does not?</h2>
+      <p>MCP adds a cost that a plain integration never has: AI model tokens. Every tool's name, description and inputs are loaded into the AI's working memory, called the context window, before it can choose one. Big servers with many tools add up fast.</p>
+      <p>Anthropic shared real numbers in its <a href="https://www.anthropic.com/engineering/advanced-tool-use" target="_blank" rel="noopener">engineering post on advanced tool use</a> (November 24, 2025). In a setup with five common MCP servers, the tool descriptions alone looked like this:</p>
+      <div class="post-table"><table>
+        <thead><tr><th>MCP server</th><th>Tools</th><th>Tokens used by tool descriptions</th></tr></thead>
+        <tbody>
+          <tr><td>GitHub</td><td>35</td><td>About 26,000</td></tr>
+          <tr><td>Slack</td><td>11</td><td>About 21,000</td></tr>
+          <tr><td>Sentry</td><td>5</td><td>About 3,000</td></tr>
+          <tr><td>Grafana</td><td>5</td><td>About 3,000</td></tr>
+          <tr><td>Splunk</td><td>2</td><td>About 2,000</td></tr>
+          <tr><td><b>Total</b></td><td><b>58</b></td><td><b>About 55,000, before the conversation starts</b></td></tr>
+        </tbody>
+      </table></div>
+      <p>Results cost tokens too. In a separate post on <a href="https://www.anthropic.com/engineering/code-execution-with-mcp" target="_blank" rel="noopener">code execution with MCP</a> (November 4, 2025), Anthropic showed one workflow dropping from 150,000 tokens to 2,000, a saving of 98.7%, by letting the AI run code instead of passing every result through the model.</p>
+      <p>The lesson for a business server is simple. Expose a few well-named tools, not your whole API. Return short, filtered results. And keep fixed, high-volume jobs in a plain integration, where no model has to read anything.</p>
+
+      <h2 id="s7">Is MCP less secure than an API integration?</h2>
+      <p>Not by itself, but it has more moving parts, so it needs more care. The MCP project's own <a href="https://modelcontextprotocol.io/specification/latest/basic/security_best_practices" target="_blank" rel="noopener">security best practices</a> set clear rules. MCP servers "MUST NOT accept any tokens that were not explicitly issued for the MCP server," which stops a server from blindly passing your logins along. The guide also recommends a least-privilege scope model that starts with low-risk read access, and it warns against catch-all scopes like "full-access."</p>
+      <p>It flags local servers too. A server installed on someone's laptop runs with the same privileges as the AI app that launched it, so only install servers you trust.</p>
+      <p>On our <a href="{{base}}services/ai-automation/mcp-servers/">MCP server builds</a>, we follow the same idea. Each tool gets the minimum access it needs. Anything that changes data gets a read-only mode or an approval step. And every call is logged, so you can see exactly what the AI did.</p>
+
+      <h2 id="s8">What does the right mix look like for a real business?</h2>
+      <p>Take a typical home services company with a dozen staff, a CRM, a booking tool and an accounting app. This is a worked example, not a client case, but it is the pattern we see most often.</p>
+      <ul>
+        <li><b>Integration 1:</b> a website form creates a lead in the CRM and texts the on-call tech. It runs hundreds of times a month and never changes.</li>
+        <li><b>Integration 2:</b> when a job is marked complete, an invoice is created in the accounting app. It must be exact every time.</li>
+        <li><b>One small MCP server on the CRM API:</b> the office manager asks Claude, "Which quotes over $5,000 from the last 30 days have no follow-up booked?" and then, "Create a follow-up task for each one." Three read tools and one write tool are enough, and the write tool asks for approval first.</li>
+      </ul>
+      <p>That is two integrations and one MCP server with four tools, all on the same CRM API. Most of the value comes from the integrations. The MCP server adds the flexibility on top.</p>
+      <p>We build this the same way every time: map the jobs and questions, build the integration and the server, connect them to the AI tools your team uses, then look after them. A focused internal MCP server is usually live in two to four weeks. If you are still working out what to build, our two-week <a href="{{base}}how-we-work/">Discovery Sprint</a> ($990) maps it first. For the wider picture, start with our <a href="{{base}}blog/ai-automation-for-small-business/">complete guide to AI automation for small business</a>.</p>
+
+      <h2 id="s9">Key takeaways</h2>
+      <ul>
+        <li>An API integration follows fixed steps. An MCP server lets an AI choose actions on request, inside the limits you set.</li>
+        <li>MCP usually sits on top of your existing API, so it adds to your integrations rather than replacing them.</li>
+        <li>Use integrations for repeat, high-volume, exact jobs, and MCP for questions and actions that change each time.</li>
+        <li>MCP costs AI model tokens on every request, so keep servers small, with a few clear tools and short results.</li>
+        <li>Follow least privilege: minimum access per tool, approvals for changes and a log of every call.</li>
+      </ul>
+
+      <div class="post-sources">
+        <span class="post-box__t">Sources cited</span>
+        <ol>
+          <li><a href="https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation" target="_blank" rel="noopener">Anthropic, Donating the Model Context Protocol and establishing the Agentic AI Foundation</a> (December 9, 2025)</li>
+          <li><a href="https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/" target="_blank" rel="noopener">Model Context Protocol blog, MCP joins the Agentic AI Foundation</a> (December 9, 2025)</li>
+          <li><a href="https://modelcontextprotocol.io/specification/latest" target="_blank" rel="noopener">Model Context Protocol, Specification (latest revision)</a> (accessed December 28, 2026)</li>
+          <li><a href="https://modelcontextprotocol.io/specification/latest/basic/security_best_practices" target="_blank" rel="noopener">Model Context Protocol, Security best practices</a> (accessed December 28, 2026)</li>
+          <li><a href="https://www.anthropic.com/engineering/advanced-tool-use" target="_blank" rel="noopener">Anthropic Engineering, Advanced tool use</a> (November 24, 2025)</li>
+          <li><a href="https://www.anthropic.com/engineering/code-execution-with-mcp" target="_blank" rel="noopener">Anthropic Engineering, Code execution with MCP</a> (November 4, 2025)</li>
+          <li><a href="{{base}}services/ai-automation/mcp-servers/">Cookies Encode, MCP server development</a> and <a href="{{base}}pricing/">Plans and pricing</a> (December 2026)</li>
+        </ol>
+      </div>
+    </article>
+    <aside class="post-side">
+      <div class="post-side__card"><span class="post-side__t">In this article</span><ol><li><a href="#s0">MCP vs API in plain words</a></li><li><a href="#s1">Side-by-side table</a></li><li><a href="#s2">Is MCP just another API?</a></li><li><a href="#s3">When to use an integration</a></li><li><a href="#s4">When MCP is the better choice</a></li><li><a href="#s5">When MCP is overkill</a></li><li><a href="#s6">The running cost of MCP</a></li><li><a href="#s7">Security</a></li><li><a href="#s8">A worked example</a></li></ol></div>
+      <div class="post-side__card post-side__card--dark"><span class="post-side__t">Related services</span><a class="post-side__link" href="{{base}}services/ai-automation/mcp-servers/">MCP server development <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="post-side__link" href="{{base}}services/custom-software/integrations/">API integrations <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation</a></div>
+    </aside>
+  </div>
+</section>
+<section class="section plate mist">
+  <div class="container faq">
+    <div class="faq__side">
+      <span class="label">Questions</span>
+      <h2>Questions people ask.</h2>
+      <p class="lead">Short answers to what business owners ask us when they are choosing between MCP and a plain integration.</p>
+      <div class="faq__card">
+        <span class="faq__card-icon"><svg aria-hidden="true"><use href="#i-handshake"/></svg></span>
+        <h3>Still have questions?</h3>
+        <p>Book a free consultation and get straight answers for your business.</p>
+        <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+<details open><summary><span>Is MCP replacing APIs?</span><i aria-hidden="true"></i></summary><div class="answer">No. Most MCP servers call an existing API behind the scenes. MCP adds a standard way for AI assistants to find and use those actions, with permissions and logs, so your API stays the foundation.</div></details>
+<details><summary><span>Can I build an MCP server without an API?</span><i aria-hidden="true"></i></summary><div class="answer">Yes. A server can read a database or files directly. For most business systems, though, it is safer to go through the official API, because it already handles sign-in, limits and permissions.</div></details>
+<details><summary><span>Which AI tools support MCP?</span><i aria-hidden="true"></i></summary><div class="answer">Claude supports MCP, and in December 2025 Anthropic said ChatGPT, Cursor, Gemini, Microsoft Copilot and Visual Studio Code had adopted it too. Many AI agent frameworks support it as well.</div></details>
+<details><summary><span>Does an MCP server cost more than an API integration?</span><i aria-hidden="true"></i></summary><div class="answer">To build, a focused MCP server is a similar size of job to a solid integration. Ours are usually live in two to four weeks. To run, MCP costs more, because every request uses AI model tokens, while a plain integration only uses server time.</div></details>
+<details><summary><span>When is an MCP server overkill?</span><i aria-hidden="true"></i></summary><div class="answer">When the job runs the same way every time and nobody will ask the AI questions about it. Fixed, high-volume work like syncing orders or sending lead alerts is cheaper and more reliable as a plain API integration.</div></details>
+<details><summary><span>Can one system have both an API integration and an MCP server?</span><i aria-hidden="true"></i></summary><div class="answer">Yes, and it is common. A CRM might have an integration that saves every web lead and an MCP server that lets the team ask Claude about those leads. Both use the same CRM API.</div></details>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container">
+    <div class="sec-head"><div><span class="label">Keep reading</span><h2>More on AI and integrations.</h2></div></div>
+    <div class="post-grid"><a class="post-card reveal" href="{{base}}blog/what-is-an-mcp-server/"><span class="post-card__cat">AI for business</span><h3>What is an MCP server, and does your business need one?</h3><p>MCP servers let AI assistants like Claude and ChatGPT safely use your CRM, database and tools. What they are, how they work and when a business needs one.</p><span class="post-card__meta">7 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d1" href="{{base}}blog/ai-agents-vs-automation/"><span class="post-card__cat">AI for business</span><h3>AI agents vs automation: which does your business need?</h3><p>What each one does, a decision table by task type, real costs and risks, and three workflows drawn as simple flows.</p><span class="post-card__meta">10 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d2" href="{{base}}blog/zapier-alternatives/"><span class="post-card__cat">Automation</span><h3>Zapier alternatives for growing businesses (2027)</h3><p>n8n, Make, Power Automate, Pipedream and custom code compared: how each one bills you, when each one wins and how to switch safely.</p><span class="post-card__meta">10 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a></div>
+  </div>
+</section>
+<section class="section cta-band plate">
+  {{bitfield:43:64:22}}
+  <div class="container cta-band__inner">
+    <div class="reveal">
+      <span class="label">Start here. Growth, encoded.</span>
+      <h2>Want AI that can use your systems safely?</h2>
+      <p class="hero__text">Book a free consultation. In 30 minutes we'll look at your tools, tell you where an integration is enough and where an MCP server earns its keep, and scope the first build. Plans start at $999 a month.</p>
+    </div>
+    <div class="cta-band__side reveal d1">
+      <div class="cta-band__who"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="72" height="72" ><div><b>Nakul Chandra</b><span>Founder, 15+ years in AI, automation and product building</span></div></div>
+      <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>

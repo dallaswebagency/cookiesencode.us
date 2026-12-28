@@ -20,8 +20,8 @@
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "c54e0177a563b9adffaf3e9359a38156",
-  "lastmod": "2026-12-27"
+  "hash": "7cdb48176b036ea701dc0077ca83653c",
+  "lastmod": "2026-12-28"
  },
  "blog/ai-agents-vs-automation/": {
   "hash": "474dd761c958ee735d9590df75811bd4",
@@ -54,6 +54,10 @@
  "blog/get-cited-in-google-ai-overviews/": {
   "hash": "399472ccf5c6fe4434ab18ebc689fe90",
   "lastmod": "2026-12-23"
+ },
+ "blog/mcp-vs-api/": {
+  "hash": "b744d1c30ab79df30d6ed1a2e4cb7150",
+  "lastmod": "2026-12-28"
  },
  "blog/mvp-development-cost/": {
   "hash": "47b6a06bb3585ba0bd265d4648545561",
@@ -136,8 +140,8 @@
   "lastmod": "2026-12-21"
  },
  "services/ai-automation/mcp-servers/": {
-  "hash": "237afe9748bdec926492b4e1d4a1c905",
-  "lastmod": "2026-12-21"
+  "hash": "a0b14921e185a4e72697d4fb7c64bcb6",
+  "lastmod": "2026-12-28"
  },
  "services/ai-products-mvps/": {
   "hash": "803395363e7e44182c558dbdaa5f16b5",
