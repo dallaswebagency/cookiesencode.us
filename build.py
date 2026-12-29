@@ -80,7 +80,7 @@ ORG = {
 SERVICE_PREFIXES = ("services/", "agency-partners/white-label-ai/")
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
-    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "case-studies": "Case studies", "testimonials": "Testimonials"}
+    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "case-studies": "Case studies", "roofing-company-marketing": "Roofing marketing", "tree-service-marketing": "Tree service marketing", "cleaning-company-marketing": "Cleaning company marketing", "testimonials": "Testimonials"}
 
 
 def bitfield(seed, cols, rows):
@@ -177,14 +177,14 @@ def write_sitemap():
         if not rec or rec["hash"] != h:
             rec = dates[meta["path"]] = {"hash": h, "lastmod": date.today().isoformat()}
         urls.append(f"  <url><loc>{SITE}{meta['path']}</loc><lastmod>{rec['lastmod']}</lastmod><priority>{pr}</priority></url>")
-        sec = "Case studies" if meta["path"].startswith("case-studies/") else "Blog" if meta["path"].startswith("blog/") and meta["path"] != "blog/" else "Services" if meta["path"].startswith(SERVICE_PREFIXES) else "Company"
+        sec = "Industries" if meta["path"].startswith(("roofing-", "tree-service-", "cleaning-")) else "Case studies" if meta["path"].startswith("case-studies/") else "Blog" if meta["path"].startswith("blog/") and meta["path"] != "blog/" else "Services" if meta["path"].startswith(SERVICE_PREFIXES) else "Company"
         if meta["path"] not in ("privacy-policy/", "terms/"):
             llms.setdefault(sec, []).append(f"- [{meta['title'].split(' | ')[0]}]({SITE}{meta['path']}): {meta['description']}")
     dates_file.write_text(json.dumps(dates, indent=1, sort_keys=True) + "\n")
     intro = ("# Cookies Encode\n\n> Cookies Encode (formerly Dallas Web Agency) is a monthly AI and custom software team for small and mid-sized businesses, "
              "startups and agencies. We build AI agents, automations, chatbots, MCP servers and custom software, and run AI SEO, GEO and paid ads. "
              "Monthly plans start at $999. Based in Dallas, Texas, serving North America, Europe and Australia. Contact: nc@cookiesencode.us\n\n")
-    (ROOT / "llms.txt").write_text(intro + "".join(f"## {k}\n\n" + "\n".join(v) + "\n\n" for k, v in [(k, llms[k]) for k in ("Services", "Case studies", "Company", "Blog") if k in llms]))
+    (ROOT / "llms.txt").write_text(intro + "".join(f"## {k}\n\n" + "\n".join(v) + "\n\n" for k, v in [(k, llms[k]) for k in ("Services", "Industries", "Case studies", "Company", "Blog") if k in llms]))
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
                "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot", "Bingbot", "Applebot", "Applebot-Extended",

@@ -1923,20 +1923,20 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .cs-card__txt h2 { font-size: clamp(1.5rem, 2.3vw, 2.1rem); line-height: 1.2; margin: 14px 0 12px; }
 .cs-card__txt p { color: var(--steel); margin: 0 0 22px; }
 @media (max-width: 980px) { .cs-card { grid-template-columns: 1fr; } }
-.post--case .post__body ul { list-style: disc; }
-.post--case .post__body ol { list-style: decimal; }
-.post--case .post__body li::marker { color: var(--deep-champagne); }
+:is(.post--case, .ind-prose) .post__body ul { list-style: disc; }
+:is(.post--case, .ind-prose) .post__body ol { list-style: decimal; }
+:is(.post--case, .ind-prose) .post__body li::marker { color: var(--deep-champagne); }
 @media (max-width: 680px) {
   .cs-stats b { font-size: 1.75rem !important; }
-  .post--case .post-table { overflow: visible; }
-  .post--case .post-table table { min-width: 0; display: block; }
-  .post--case .post-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .post--case .post-table tbody, .post--case .post-table tr, .post--case .post-table td { display: block; }
-  .post--case .post-table tr { padding: 14px 16px; border-bottom: 1px solid var(--line); }
-  .post--case .post-table tr:last-child { border-bottom: 0; }
-  .post--case .post-table td { padding: 5px 0; border: 0; }
-  .post--case .post-table td:first-child { font-weight: 600; font-size: 1.05rem; }
-  .post--case .post-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 500; color: var(--deep-champagne); }
+  :is(.post--case, .ind-prose) .post-table { overflow: visible; }
+  :is(.post--case, .ind-prose) .post-table table { min-width: 0; display: block; }
+  :is(.post--case, .ind-prose) .post-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  :is(.post--case, .ind-prose) .post-table tbody, :is(.post--case, .ind-prose) .post-table tr, :is(.post--case, .ind-prose) .post-table td { display: block; }
+  :is(.post--case, .ind-prose) .post-table tr { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  :is(.post--case, .ind-prose) .post-table tr:last-child { border-bottom: 0; }
+  :is(.post--case, .ind-prose) .post-table td { padding: 5px 0; border: 0; }
+  :is(.post--case, .ind-prose) .post-table td:first-child { font-weight: 600; font-size: 1.05rem; }
+  :is(.post--case, .ind-prose) .post-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 500; color: var(--deep-champagne); }
 }
 
 /* Footer: contact row and compact spacing */
@@ -1967,3 +1967,12 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
   .footer__col:last-child ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
   .footer__info { display: grid; gap: 16px; }
 }
+
+/* Industry and location pages */
+.ind-prose { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 28px clamp(32px, 5vw, 72px); align-items: start; }
+.ind-prose__h { position: sticky; top: 130px; }
+.ind-prose__h h2 { font-size: clamp(1.7rem, 2.7vw, 2.4rem); }
+.ind-prose .post__body { max-width: none; min-width: 0; }
+.ind-prose .post__body > :last-child { margin-bottom: 0; }
+.ind-prose .post-table, .plate.mist .ind-prose .post-box { background: var(--paper); }
+@media (max-width: 1000px) { .ind-prose { grid-template-columns: 1fr; } .ind-prose__h { position: static; } }
