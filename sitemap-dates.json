@@ -20,8 +20,8 @@
   "lastmod": "2026-12-21"
  },
  "blog/": {
-  "hash": "7cdb48176b036ea701dc0077ca83653c",
-  "lastmod": "2026-12-28"
+  "hash": "51ee5ff4e55452874207454bcc0ec68a",
+  "lastmod": "2026-12-29"
  },
  "blog/ai-agents-vs-automation/": {
   "hash": "474dd761c958ee735d9590df75811bd4",
@@ -34,6 +34,10 @@
  "blog/ai-chatbot-cost-small-business/": {
   "hash": "e66dfb42bf9d7917a2e139b3eb485e10",
   "lastmod": "2026-12-21"
+ },
+ "blog/ai-voice-agent-small-business/": {
+  "hash": "caf07c3c11197b42ea995a5d350bce34",
+  "lastmod": "2026-12-29"
  },
  "blog/claim-your-business-on-chatgpt/": {
   "hash": "b0106f05018a7be634c02e7aae883139",
@@ -136,8 +140,8 @@
   "lastmod": "2026-12-21"
  },
  "services/ai-automation/chatbots/": {
-  "hash": "756f4a85e23b554f2fa4b0bac329afa9",
-  "lastmod": "2026-12-21"
+  "hash": "9c66dcf9f184ab40b0820a24a36b7116",
+  "lastmod": "2026-12-29"
  },
  "services/ai-automation/mcp-servers/": {
   "hash": "a0b14921e185a4e72697d4fb7c64bcb6",
