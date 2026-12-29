@@ -1938,3 +1938,9 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
   .post--case .post-table td:first-child { font-weight: 600; font-size: 1.05rem; }
   .post--case .post-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 500; color: var(--deep-champagne); }
 }
+
+/* Footer address */
+.footer__addr { margin-top: 18px; font-style: normal; }
+.footer__addr a { display: inline-flex; align-items: center; gap: 10px; color: var(--on-dark-text); font-size: .92rem; line-height: 1.5; }
+.footer__addr a:hover { color: var(--pale-champagne); }
+.footer__addr svg { flex: none; width: 34px; height: 34px; padding: 8px; border-radius: 8px; background: rgba(255,255,255,.07); color: var(--pale-champagne); }
