@@ -71,7 +71,8 @@ ORG = {
     "logo": {"@type": "ImageObject", "url": SITE + "assets/img/logo-512.png", "width": 512, "height": 512},
     "image": SITE + "assets/img/og-cover.png",
     "email": "nc@cookiesencode.us",
-    "address": {"@type": "PostalAddress", "streetAddress": "2870 Liberty Street, 36", "addressLocality": "Dallas", "addressRegion": "TX", "postalCode": "75212", "addressCountry": "US"},
+    "address": [{"@type": "PostalAddress", "streetAddress": "2870 Liberty Street, 36", "addressLocality": "Dallas", "addressRegion": "TX", "postalCode": "75212", "addressCountry": "US"},
+                {"@type": "PostalAddress", "addressLocality": "Cochrane", "addressRegion": "AB", "addressCountry": "CA"}],
     "sameAs": ["https://www.linkedin.com/company/cookiesencode/", "https://www.trustpilot.com/review/dallaswebagency.us"],
     "alternateName": "Dallas Web Agency",
 }
