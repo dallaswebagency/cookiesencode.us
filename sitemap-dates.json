@@ -104,79 +104,87 @@
   "lastmod": "2026-12-29"
  },
  "cleaning-cancellation-policy/": {
-  "hash": "69d025c8dac216918a6f4a7d340da4ca",
+  "hash": "2ce5bc73cf5c4b11b5a121524913e864",
   "lastmod": "2026-12-30"
  },
  "cleaning-cancellation-policy/calgary/": {
-  "hash": "6e7a939ba39e5a234fd83dfffae8aea0",
+  "hash": "dc1858771ad2467fa1859169d32c8cef",
   "lastmod": "2026-12-30"
  },
  "cleaning-cancellation-policy/dallas/": {
-  "hash": "913448527fa28e12b802674524417b86",
+  "hash": "5418b752b80ecf39efa506bf82cfbea4",
   "lastmod": "2026-12-30"
  },
  "cleaning-cancellation-policy/new-jersey/": {
-  "hash": "3cc349c3255e0b269053bdbbf4934e43",
+  "hash": "6480184e11bb5bda12ade46eb5c71f80",
   "lastmod": "2026-12-30"
  },
  "cleaning-cancellation-policy/philadelphia/": {
-  "hash": "2e94c4a83f4058fef73e562c6148f4a5",
+  "hash": "56e5448404375bd80fea13cf655826c1",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-hiring/": {
-  "hash": "5aec3f443f143252782e795729edda1a",
+  "hash": "518d9f6443e5376e3f45a6c06851045a",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-hiring/calgary/": {
-  "hash": "bb932a32634d238f4b76f4661ded5660",
+  "hash": "410220beb9933963e397fa4c213c63e2",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-hiring/dallas/": {
-  "hash": "08bba04df23b5fa446c03d2cbc69c7ad",
+  "hash": "ea87b92817a0ba097569c996ff7a845d",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-hiring/new-jersey/": {
-  "hash": "502d501a4146a8c943cf6fad9d3c577b",
+  "hash": "10c144f1d6d02d375ec4c473a73c06f0",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-hiring/philadelphia/": {
-  "hash": "d0509e4e14e9cfb955eddcd73c45ebac",
+  "hash": "d876966c38bb7f2401c54de0bf35118c",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/": {
-  "hash": "2d081ed86153f8b34d6e005a9503e083",
+  "hash": "01bcdd294e229a6b31a358fd9902fdcf",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-marketing/calgary/": {
+  "hash": "6c7a1ddcdcc6c12136ff78e7663a8f5f",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-marketing/dallas/": {
+  "hash": "885cf0857c0552e43c43bc71efd292c5",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/greater-philadelphia/": {
-  "hash": "0991148b7ef48bb52e22a473dd10e217",
+  "hash": "02d55e55247f545f75cfd0cc53de1e18",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/new-jersey/": {
-  "hash": "db5f972188f4532953be8e6214d2fec6",
+  "hash": "41e70657f51953f251c2d503059aa698",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/south-jersey/": {
-  "hash": "699f8fb07d43888aad292e19267bba27",
+  "hash": "0c8cfc1f0181dfddb44118f1fe19463c",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-phone-script/": {
-  "hash": "29e301e9230fe2c18014631332bc113b",
+  "hash": "4c8b5efe2ea55da4c006c87fc5c246c7",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-phone-script/calgary/": {
-  "hash": "7164a4eb2f26008a48ac0029eeb80fba",
+  "hash": "fd72a70801e32307ec1b4ff34ad8d477",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-phone-script/dallas/": {
-  "hash": "3a1da580fe6d3cb128dda46ee234d7d7",
+  "hash": "45809327a01ab94307279e6b5cab743f",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-phone-script/new-jersey/": {
-  "hash": "7e31cdf539e6f931cc4d7a3d3f599abe",
+  "hash": "2f9381ada4fd30dfaac88794b0fa8035",
   "lastmod": "2026-12-30"
  },
  "cleaning-company-phone-script/philadelphia/": {
-  "hash": "b7a30d864a0d81a2f1e6551771347923",
+  "hash": "0d447cd59383a3ba9cc1bb4c1c9629bc",
   "lastmod": "2026-12-30"
  },
  "contact/": {
@@ -204,32 +212,40 @@
   "lastmod": "2026-12-21"
  },
  "roofing-company-marketing/": {
-  "hash": "6f0c6cf1758cf54a57068094d2597c0c",
-  "lastmod": "2026-12-29"
+  "hash": "fdb6eddf4b96d80797fe3b70cca42f13",
+  "lastmod": "2026-12-30"
+ },
+ "roofing-company-marketing/calgary/": {
+  "hash": "92800dcba918f31237dbf37aa4a0143d",
+  "lastmod": "2026-12-30"
+ },
+ "roofing-company-marketing/dallas/": {
+  "hash": "8de2f9708c3d1d43c80abbac4f7d4eab",
+  "lastmod": "2026-12-30"
  },
  "roofing-company-marketing/greater-philadelphia/": {
-  "hash": "6f0c26848a665eb5571500db7f8e477c",
-  "lastmod": "2026-12-29"
+  "hash": "7d2669e13a2d7de5c757e021d26a48d4",
+  "lastmod": "2026-12-30"
  },
  "roofing-company-marketing/new-jersey/": {
-  "hash": "4915f5c8cda3a0ab570b1541051c85a7",
-  "lastmod": "2026-12-29"
+  "hash": "9a1b7b76a886687860be44316e9691ff",
+  "lastmod": "2026-12-30"
  },
  "roofing-company-marketing/south-jersey/": {
-  "hash": "e72f939bba70f6e22f38887a5cee3dde",
-  "lastmod": "2026-12-29"
+  "hash": "575323f50449a56fdbdc7904d7728a9f",
+  "lastmod": "2026-12-30"
  },
  "roofing-leads/": {
-  "hash": "ca1928d3fd781845229611bc9560693a",
-  "lastmod": "2026-12-29"
+  "hash": "ce9fc1900b6f63b9bc9749e9b052c039",
+  "lastmod": "2026-12-30"
  },
  "roofing-seo/": {
-  "hash": "e579cefebd98a45abca2c1bdbba879a6",
-  "lastmod": "2026-12-29"
+  "hash": "133c111bc5c60a4b061cc901aa5e4cb4",
+  "lastmod": "2026-12-30"
  },
  "roofing-website-design/": {
-  "hash": "bdb89233880a93541617d2071e43fa76",
-  "lastmod": "2026-12-29"
+  "hash": "7dfe5d055c9c198dbdaecb1ed153bbc1",
+  "lastmod": "2026-12-30"
  },
  "services/": {
   "hash": "5de96b35f460bbd54e2db5fbc393c55a",
@@ -316,31 +332,39 @@
   "lastmod": "2026-12-21"
  },
  "tree-service-leads/": {
-  "hash": "865de57eeecb4039314f050bb75247cf",
-  "lastmod": "2026-12-29"
+  "hash": "01e4e440f8aa7404f02348a5034820b6",
+  "lastmod": "2026-12-30"
  },
  "tree-service-marketing/": {
-  "hash": "c37ff2c773cd5f92a068f32da29b03b8",
-  "lastmod": "2026-12-29"
+  "hash": "40351f408e842fbd002efaf406704307",
+  "lastmod": "2026-12-30"
+ },
+ "tree-service-marketing/calgary/": {
+  "hash": "7094de23a59fbad7a1d0bf2c36f1200c",
+  "lastmod": "2026-12-30"
+ },
+ "tree-service-marketing/dallas/": {
+  "hash": "7485f8c78bb2653a36ab4df4e4e43089",
+  "lastmod": "2026-12-30"
  },
  "tree-service-marketing/greater-philadelphia/": {
-  "hash": "888c2fefe0420dc20d27486c9a75bcca",
-  "lastmod": "2026-12-29"
+  "hash": "6f7a973ddb6972b5620ebc820af8708a",
+  "lastmod": "2026-12-30"
  },
  "tree-service-marketing/new-jersey/": {
-  "hash": "6ad0b6e07f299d2719fdea051f77a9a8",
-  "lastmod": "2026-12-29"
+  "hash": "79f5df99c15d6f8bd2b37dfc1bfeb409",
+  "lastmod": "2026-12-30"
  },
  "tree-service-marketing/south-jersey/": {
-  "hash": "2adcea4b1ac859ff77bfc6a213c95601",
-  "lastmod": "2026-12-29"
+  "hash": "3534e091752f3850673eaf840cc53cc8",
+  "lastmod": "2026-12-30"
  },
  "tree-service-seo/": {
-  "hash": "b955769cf95cbb83744c4e019f2db9c6",
-  "lastmod": "2026-12-29"
+  "hash": "5b5d99cac39ba41ee43843e0c42ad664",
+  "lastmod": "2026-12-30"
  },
  "tree-service-website-design/": {
-  "hash": "7ff53097a4347bff483faa05657208ed",
-  "lastmod": "2026-12-29"
+  "hash": "72a3ebbe1ed21049ac9b253722d01054",
+  "lastmod": "2026-12-30"
  }
 }
