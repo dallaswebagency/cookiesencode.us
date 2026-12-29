@@ -80,7 +80,7 @@ ORG = {
 SERVICE_PREFIXES = ("services/", "agency-partners/white-label-ai/")
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
-    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "case-studies": "Case studies", "roofing-company-marketing": "Roofing marketing", "tree-service-marketing": "Tree service marketing", "cleaning-company-marketing": "Cleaning company marketing", "testimonials": "Testimonials"}
+    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "case-studies": "Case studies", "roofing-company-marketing": "Roofing marketing", "tree-service-marketing": "Tree service marketing", "cleaning-company-marketing": "Cleaning company marketing", "cleaning-company-hiring": "Hire and keep cleaners", "cleaning-company-phone-script": "Phone script", "cleaning-cancellation-policy": "Cancellation policy", "testimonials": "Testimonials"}
 
 
 def bitfield(seed, cols, rows):

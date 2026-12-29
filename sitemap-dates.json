@@ -103,21 +103,81 @@
   "hash": "479daed12a86625b6e983d25a3862fa2",
   "lastmod": "2026-12-29"
  },
+ "cleaning-cancellation-policy/": {
+  "hash": "69d025c8dac216918a6f4a7d340da4ca",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-cancellation-policy/calgary/": {
+  "hash": "6e7a939ba39e5a234fd83dfffae8aea0",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-cancellation-policy/dallas/": {
+  "hash": "913448527fa28e12b802674524417b86",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-cancellation-policy/new-jersey/": {
+  "hash": "3cc349c3255e0b269053bdbbf4934e43",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-cancellation-policy/philadelphia/": {
+  "hash": "2e94c4a83f4058fef73e562c6148f4a5",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-hiring/": {
+  "hash": "5aec3f443f143252782e795729edda1a",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-hiring/calgary/": {
+  "hash": "bb932a32634d238f4b76f4661ded5660",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-hiring/dallas/": {
+  "hash": "08bba04df23b5fa446c03d2cbc69c7ad",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-hiring/new-jersey/": {
+  "hash": "502d501a4146a8c943cf6fad9d3c577b",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-hiring/philadelphia/": {
+  "hash": "d0509e4e14e9cfb955eddcd73c45ebac",
+  "lastmod": "2026-12-30"
+ },
  "cleaning-company-marketing/": {
-  "hash": "9285be5829bf82ed628a1a7756ae7e60",
-  "lastmod": "2026-12-29"
+  "hash": "2d081ed86153f8b34d6e005a9503e083",
+  "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/greater-philadelphia/": {
-  "hash": "d82671390fbbbcc2e283779ceddaf0c0",
-  "lastmod": "2026-12-29"
+  "hash": "0991148b7ef48bb52e22a473dd10e217",
+  "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/new-jersey/": {
-  "hash": "d72d37517a5a26616665b577ff2b6142",
-  "lastmod": "2026-12-29"
+  "hash": "db5f972188f4532953be8e6214d2fec6",
+  "lastmod": "2026-12-30"
  },
  "cleaning-company-marketing/south-jersey/": {
-  "hash": "bf43cf3707332feb6acdf95afa3f0aa8",
-  "lastmod": "2026-12-29"
+  "hash": "699f8fb07d43888aad292e19267bba27",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-phone-script/": {
+  "hash": "29e301e9230fe2c18014631332bc113b",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-phone-script/calgary/": {
+  "hash": "7164a4eb2f26008a48ac0029eeb80fba",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-phone-script/dallas/": {
+  "hash": "3a1da580fe6d3cb128dda46ee234d7d7",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-phone-script/new-jersey/": {
+  "hash": "7e31cdf539e6f931cc4d7a3d3f599abe",
+  "lastmod": "2026-12-30"
+ },
+ "cleaning-company-phone-script/philadelphia/": {
+  "hash": "b7a30d864a0d81a2f1e6551771347923",
+  "lastmod": "2026-12-30"
  },
  "contact/": {
   "hash": "8af7f7a9ba28a310e1e3390023f87107",
