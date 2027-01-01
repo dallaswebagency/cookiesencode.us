@@ -1901,6 +1901,9 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .post-table tr:last-child td { border-bottom: 0; }
 .post-box { margin: 26px 0; padding: 22px 24px; border: 1px solid var(--line); border-radius: 12px; }
 .post-box ul, .post-box ol { margin: 0; }
+.post-code { margin: 14px 0 24px; padding: 18px 20px; background: var(--midnight); color: #E7E9EC; border-radius: 12px; overflow-x: auto; font: 400 .82rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; tab-size: 2; max-width: 100%; }
+.post-code code { font: inherit; color: inherit; background: none; padding: 0; }
+@media (max-width: 640px) { .post-code { font-size: .72rem; padding: 14px 16px; } }
 .post-sources { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--line); }
 .post-sources ol { font-size: .92rem !important; }
 .post-updated { font-size: .92rem !important; color: var(--steel) !important; }

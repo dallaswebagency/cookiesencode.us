@@ -1,0 +1,300 @@
+<!--meta {
+  "title": "Schema Markup for AI Search: What to Add | Cookies Encode",
+  "description": "Which schema markup to add for AI search in 2027: copy-paste JSON-LD for Organization, Service, BlogPosting and FAQPage, plus what Google says to skip.",
+  "path": "blog/schema-markup-for-ai-search/",
+  "image": "assets/img/blog/schema-markup-for-ai-search.png",
+  "nav": "company",
+  "crumb": "Schema markup for AI search",
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Schema markup for AI search: what to add and why",
+      "description": "Which schema markup to add for AI search in 2027: copy-paste JSON-LD for Organization, Service, BlogPosting and FAQPage, plus what Google says to skip.",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {"@type": "Person", "name": "Nakul Chandra", "url": "https://www.linkedin.com/in/nakulchandra/"},
+      "publisher": {"@id": "https://cookiesencode.us/#organization"},
+      "mainEntityOfPage": "https://cookiesencode.us/blog/schema-markup-for-ai-search/",
+      "image": "https://cookiesencode.us/assets/img/blog/schema-markup-for-ai-search.png",
+      "keywords": "schema markup for ai search, schema markup, json-ld, structured data for ai search, organization schema, faqpage schema"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Does schema markup help you show up in ChatGPT or Google AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "It helps machines read your facts correctly, but it does not earn citations on its own. Google says structured data is not required for its generative AI features, while Microsoft says schema helps its LLMs understand content. Treat it as a clarity layer on top of good pages."}},
+        {"@type": "Question", "name": "Is there a special schema type for AI search?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google says there is no special schema.org markup you need to add for its AI features. The useful types are the ordinary ones: Organization, Service, BlogPosting and FAQPage, linked together with one @id."}},
+        {"@type": "Question", "name": "Should I still use FAQPage schema after Google dropped FAQ rich results?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the questions and answers are printed on the page. Google stopped showing FAQ rich results on May 7, 2026, so you will not get the extra search listing. The markup still labels real questions and answers for any machine that reads it."}},
+        {"@type": "Question", "name": "Is JSON-LD better than Microdata for schema markup?", "acceptedAnswer": {"@type": "Answer", "text": "For most small business sites, yes. JSON-LD sits in one script block, separate from your design, so it is easier to write, check and update. The 2024 Web Almanac found it on 41% of pages it studied."}},
+        {"@type": "Question", "name": "Do I need an llms.txt file as well as schema?", "acceptedAnswer": {"@type": "Answer", "text": "Not for Google. Google says Google Search ignores llms.txt and similar AI text files, so they neither help nor harm you there. Some other tools may read one, so it is a cheap extra, not a replacement for schema."}},
+        {"@type": "Question", "name": "Can schema markup hurt my site?", "acceptedAnswer": {"@type": "Answer", "text": "Correct markup that matches the page will not hurt. The risk is markup that says more than the page shows, such as reviews, prices or questions a visitor cannot see. That gives machines a false picture of your business, which is the opposite of what you want."}}
+      ]
+    }
+  ]
+} -->
+
+<section class="hero ph plate post-hero">
+  {{bitfield:47:64:30}}
+  <div class="container ph__inner">
+    <div class="reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span class="crumbs__sep">/</span><a href="{{base}}blog/">Blog</a><span class="crumbs__sep">/</span><span aria-current="page">AI SEO &amp; GEO</span></nav>
+      <span class="label">AI SEO &amp; GEO</span>
+      <h1>Schema markup for AI search: what to add and why</h1>
+      <p class="post-meta"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="36" height="36"><span><b>Nakul Chandra</b>, Co-founder &amp; Account Director</span><span>Published 1 January 2027</span><span>10 min read</span></p>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container post">
+    <article class="prose post__body">
+      <p class="post__intro">For AI search, add four kinds of schema markup first: Organization on every page, Service on each service page, BlogPosting on each post and FAQPage wherever a page shows real questions, all linked to one @id. The reason is clarity: schema states your name, services, authors and dates in a format machines do not have to guess at, so AI tools are less likely to get your facts wrong. It will not buy you citations on its own, and Google says there is no special AI schema. Below is copy-paste JSON-LD for each type, plus the exact schema our own site uses.</p>
+
+      <div class="post-tldr">
+        <span class="post-tldr__t">TL;DR</span>
+        <ul>
+          <li>Schema markup is structured data, usually one JSON-LD block, that labels the facts on a page so machines do not have to infer them.</li>
+          <li>It is for owners and marketers who want ChatGPT, Copilot and Google's AI features to describe their business accurately.</li>
+          <li>Google says structured data is not required for its AI features (December 2026). Microsoft says schema helps its LLMs understand content (March 2025).</li>
+          <li>Start with four blocks: Organization, Service, BlogPosting and FAQPage, all pointing to the same Organization @id.</li>
+          <li>Avoid markup that says more than the page shows, and stop expecting FAQ rich results: Google retired them on May 7, 2026.</li>
+        </ul>
+      </div>
+
+      <div class="post-cta">
+        <p><b>Not sure what schema your site has today?</b> Book a free call and we'll check your homepage and top service page live, then tell you what is missing.</p>
+        <a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free schema check</a>
+      </div>
+
+      <h2 id="s0">What is schema markup, in plain English?</h2>
+      <p>Schema markup is a set of labels you add to a page's code that says what each fact is. Your page might say "Open 8 to 6, Dallas, water heater repair." A person understands that at a glance. Schema spells it out for machines: this is a business, this is its address, this is a service it sells.</p>
+      <p>The labels come from <a href="https://schema.org/" target="_blank" rel="noopener">Schema.org</a>, a shared vocabulary that search engines read. Its site says that as of 2024, over 45 million web domains mark up their pages with more than 450 billion Schema.org objects.</p>
+      <p>There are three ways to write it: JSON-LD, Microdata and RDFa. JSON-LD is the one to use. It sits in a single script block, apart from your design, so you can change it without touching the layout. The <a href="https://almanac.httparchive.org/en/2024/structured-data" target="_blank" rel="noopener">2024 Web Almanac</a> (HTTP Archive, November 2024) found JSON-LD on 41% of the pages it studied.</p>
+
+      <h2 id="s1">Does schema markup help you show up in AI search?</h2>
+      <p>It helps AI tools read you correctly. It does not buy you a place in their answers. The two biggest search companies say slightly different things, and both matter.</p>
+      <p>Google is clear that schema is not a ticket into AI Overviews or AI Mode. Its <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide to generative AI features</a> (updated December 2, 2026) says: "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add." The same guide adds that it is "a good idea to continue using it as part of your overall SEO strategy," because it helps with rich results in normal search.</p>
+      <p>Microsoft goes a step further. At SMX Munich in March 2025, Fabrice Canel of Microsoft Bing confirmed that schema markup helps Microsoft's LLMs understand your content, as <a href="https://searchengineland.com/microsoft-bing-copilot-use-schema-for-its-llms-453455" target="_blank" rel="noopener">reported by Search Engine Land</a> (March 20, 2025). That covers Bing and Copilot.</p>
+      <p>We could not find an official statement from OpenAI, Anthropic or Perplexity on how their assistants use schema. So be wary of anyone who promises that schema "ranks you in ChatGPT." The honest case is simpler. AI answers are built from pages the tools fetch and read. When your name, services, prices and dates are stated the same way in plain text and in schema, there is less room for a tool to get them wrong.</p>
+
+      <h2 id="s2">Which schema types should you add first?</h2>
+      <p>Four types cover most small and mid-sized business sites. Add them in this order, then the two nice-to-haves if your site builder makes them easy.</p>
+      <div class="post-table"><table>
+        <thead><tr><th>Schema type</th><th>What it tells machines</th><th>Where it goes</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td>Organization</td><td>Your name, website, logo, contact details and profiles elsewhere</td><td>Every page, or at least the homepage</td><td>Add first</td></tr>
+          <tr><td>Service (or LocalBusiness for a storefront)</td><td>What you sell, where you sell it and who provides it</td><td>Each service page</td><td>Add first</td></tr>
+          <tr><td>BlogPosting</td><td>Who wrote a post, when it was published and when it changed</td><td>Each blog post</td><td>Add first</td></tr>
+          <tr><td>FAQPage</td><td>The questions and answers printed on the page</td><td>Pages with a visible FAQ</td><td>Add if the FAQ is real</td></tr>
+          <tr><td>BreadcrumbList</td><td>Where the page sits in your site</td><td>Every page below the homepage</td><td>Nice to have</td></tr>
+          <tr><td>WebSite and WebPage</td><td>The site and page the other blocks belong to</td><td>Every page</td><td>Nice to have</td></tr>
+        </tbody>
+      </table></div>
+      <p>The trick that ties it together is the <b>@id</b>. Give your Organization block a fixed ID, such as your homepage URL plus <b>#organization</b>. Then every Service and BlogPosting block points to that ID instead of repeating your details. Machines see one business, described the same way on every page.</p>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/schema-ai-search-stack.webp" alt="The four schema blocks to add first: Organization answers who are you, with name, url, logo, address, phone and sameAs links, and holds the @id every other block points to. Service answers what do you sell, with name, description, url and areaServed, and its provider points to the Organization @id. BlogPosting answers what do you know, with headline, author, image, datePublished and dateModified, and its publisher points to the Organization @id. FAQPage answers what do people ask, with the questions and answers printed on the page, word for word" width="1600" height="935" loading="lazy"></figure>
+
+      <h2 id="s3">How do you write Organization schema?</h2>
+      <p>Organization is the block every other block leans on, so get it right first. Use your legal or trading name exactly as it appears on your site, your Google Business Profile and your other listings. Here is a template for a made-up Dallas plumber. Swap in your own details and paste it into the <b>head</b> of every page, or of your homepage if your platform only allows one.</p>
+<pre class="post-code"><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.example.com/#organization",
+  "name": "Example Plumbing Co.",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "description": "Licensed plumbers for homes and small businesses in Dallas, TX.",
+  "email": "hello@example.com",
+  "telephone": "+1-214-555-0100",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100 Main Street",
+    "addressLocality": "Dallas",
+    "addressRegion": "TX",
+    "postalCode": "75201",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/example-plumbing/",
+    "https://www.facebook.com/exampleplumbing"
+  ]
+}
+&lt;/script&gt;</code></pre>
+      <p>Two fields do more work than they look. <b>description</b> is your one-line answer to "what do you do, and for whom." Write it the way you would want an AI tool to repeat it. <b>sameAs</b> lists your profiles on other sites, which helps machines connect your website to your LinkedIn page, your reviews and your listings. If you have claimed your profile in ChatGPT, keep these details identical to it. Our guide to <a href="{{base}}blog/claim-your-business-on-chatgpt/">claiming your business on ChatGPT</a> covers that step.</p>
+
+      <h2 id="s4">How do you mark up your service pages?</h2>
+      <p>Give each service page its own Service block. One page, one service, one block. The <b>provider</b> field points back to your Organization @id, so you do not repeat your address on every page.</p>
+<pre class="post-code"><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.example.com/water-heater-repair/#service",
+  "name": "Water heater repair",
+  "serviceType": "Water heater repair",
+  "description": "Same-day repair and replacement of gas and electric water heaters.",
+  "url": "https://www.example.com/water-heater-repair/",
+  "provider": { "@id": "https://www.example.com/#organization" },
+  "areaServed": { "@type": "City", "name": "Dallas" }
+}
+&lt;/script&gt;</code></pre>
+      <p>Keep the <b>description</b> to one plain sentence that matches the first line of the page. If the page says you serve Dallas and Fort Worth, say both in <b>areaServed</b>. If the page does not mention an area, leave it out. A storefront that customers visit in person can use LocalBusiness, or a more specific type such as Plumber, in place of Organization. The same @id rule applies.</p>
+
+      <div class="post-cta">
+        <p><b>Rather not hand-code JSON-LD?</b> Schema, page rewrites and monthly AI visibility tracking are part of every plan, from $999 a month for 25 team hours.</p>
+        <a class="btn btn--gold btn--sm" href="{{base}}pricing/">See plans and pricing</a>
+      </div>
+
+      <h2 id="s5">What schema does a blog post need?</h2>
+      <p>BlogPosting. It names the author, the publisher and two dates, which is exactly what an AI tool needs to judge whether a post is current and who stands behind it. This is close to the block on this very page.</p>
+<pre class="post-code"><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How often should you flush a water heater?",
+  "description": "A plain-English guide to flushing tank water heaters, with a yearly checklist.",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Doe",
+    "url": "https://www.example.com/about/jane-doe/"
+  },
+  "publisher": { "@id": "https://www.example.com/#organization" },
+  "mainEntityOfPage": "https://www.example.com/blog/flush-a-water-heater/",
+  "image": "https://www.example.com/images/flush-a-water-heater.png"
+}
+&lt;/script&gt;</code></pre>
+      <p>Three rules keep it useful. Use a real person as the author and link to a page about them. Change <b>dateModified</b> only when the content really changes, not every time the site rebuilds. And use a full <b>https</b> address for the image, not a relative path. Fresh, dated content matters for AI answers: in the same Search Engine Land report, Canel said "Gen AIs value fresh content in particular."</p>
+
+      <h2 id="s6">Should you still add FAQPage schema in 2027?</h2>
+      <p>Yes, but for a different reason than before. Google's <a href="https://developers.google.com/search/updates" target="_blank" rel="noopener">documentation changelog</a> says FAQ rich results "will no longer appear in Google Search starting May 7, 2026," and Google removed the FAQ rich result documentation on June 15, 2026. So FAQPage markup no longer earns the extra drop-down answers under your listing.</p>
+      <p>What it still does is label real questions and their answers, in the same question-and-answer shape people use when they ask an AI assistant. That is why we keep it on our own pages. The rule is strict: mark up only the questions and answers a visitor can see on the page, word for word.</p>
+<pre class="post-code"><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you repair tankless water heaters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We repair and replace gas and electric tankless units across Dallas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer same-day service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for calls booked before noon on weekdays."
+      }
+    }
+  ]
+}
+&lt;/script&gt;</code></pre>
+      <p>If you want the wider picture on how Google picks its AI sources, our guide to <a href="{{base}}blog/get-cited-in-google-ai-overviews/">getting cited in Google AI Overviews</a> covers what else counts, and what Google says you can ignore.</p>
+
+      <h2 id="s7">What does schema look like on a real site?</h2>
+      <p>Here is ours. Every page on cookiesencode.us is built from one source file by a small script, and that script writes the schema at the same time. Sitewide blocks (Organization, WebSite, WebPage and breadcrumbs) are added automatically. Page-level blocks (Service, BlogPosting and FAQPage) come from each page's own content, so the FAQ in the code is always the FAQ on the page.</p>
+      <figure class="post-fig"><img src="{{base}}assets/img/blog/schema-ai-search-our-site.webp" alt="Schema types on cookiesencode.us by page type. Every page carries Organization, WebSite and WebPage. Every page below the homepage adds a breadcrumb. Service pages add Service and FAQPage. Blog posts add BlogPosting and FAQPage. The homepage and pricing page add FAQPage. Contact and About pages carry only the sitewide blocks" width="1600" height="973" loading="lazy"></figure>
+      <p>This is a trimmed copy of the Organization block that sits on every one of our pages. Every Service and BlogPosting block on the site points to its @id.</p>
+<pre class="post-code"><code>{
+  "@type": "Organization",
+  "@id": "https://cookiesencode.us/#organization",
+  "name": "Cookies Encode",
+  "alternateName": "Dallas Web Agency",
+  "url": "https://cookiesencode.us/",
+  "description": "Cookies Encode is a monthly AI and custom software team for businesses, startups and agencies.",
+  "logo": { "@type": "ImageObject", "url": "https://cookiesencode.us/assets/img/logo-512.png" },
+  "sameAs": [
+    "https://www.linkedin.com/company/cookiesencode/",
+    "https://www.trustpilot.com/review/dallaswebagency.us"
+  ]
+}</code></pre>
+      <p>Note <b>alternateName</b>. We renamed from Dallas Web Agency, and that one field tells machines the old name and the new one are the same business. If you have rebranded, merged or trade under a second name, add it. It is one of the simplest ways to stop an AI tool treating you as two companies.</p>
+      <p>Our build also writes an llms.txt file, because it costs nothing to generate. But Google's guide is blunt that Google Search ignores these files, so creating one "will neither harm nor help your site's visibility or rankings in Google Search." Schema, not llms.txt, is where the effort should go.</p>
+
+      <h2 id="s8">How do you test and maintain your schema?</h2>
+      <p>Schema breaks quietly. A theme update, a new plugin or a copied page can drop a block or add a second, different one. Build these checks into your routine.</p>
+      <div class="post-box">
+        <span class="post-box__t">Schema upkeep checklist</span>
+        <ul>
+          <li><b>Validate after every site change.</b> Run your homepage, one service page and one post through a structured data validator and fix every error.</li>
+          <li><b>Check the JSON parses.</b> One missing comma breaks the whole block. Our own build stops if any page's schema is not valid JSON.</li>
+          <li><b>One Organization, one @id.</b> Search your page source for "Organization". If a plugin adds a second block with a different name or logo, remove one.</li>
+          <li><b>Match the visible page.</b> Prices, hours, reviews and FAQs in the code must match what a visitor sees. Never mark up content that is hidden or not there.</li>
+          <li><b>Keep names consistent.</b> Your name, address and phone should read the same in schema, on your site and on every listing.</li>
+          <li><b>Review every quarter.</b> Check schema alongside your AI visibility tracking, and update descriptions when your services change.</li>
+        </ul>
+      </div>
+      <p>This is the same checklist our <a href="{{base}}services/digital-growth/ai-seo-geo/">AI SEO and GEO service</a> runs every month, next to content updates and tracking how often AI tools mention you. For the strategy behind it, read <a href="{{base}}blog/generative-engine-optimization-geo/">GEO explained</a>.</p>
+
+      <h2 id="s9">Key takeaways</h2>
+      <ul>
+        <li>Schema markup labels the facts on your pages so machines, including AI tools, do not have to guess them.</li>
+        <li>Google says schema is not required for its AI features and there is no special AI markup. Microsoft says schema helps its LLMs understand content.</li>
+        <li>Start with Organization, Service, BlogPosting and FAQPage in JSON-LD, all linked to one Organization @id.</li>
+        <li>FAQ rich results ended on May 7, 2026. Keep FAQPage only for questions printed on the page.</li>
+        <li>Validate after every change and keep schema, site and listings saying the same thing.</li>
+      </ul>
+
+      <div class="post-sources">
+        <span class="post-box__t">Sources cited</span>
+        <ol>
+          <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google Search Central, Optimizing your website for generative AI features on Google Search</a> (last updated December 2, 2026)</li>
+          <li><a href="https://developers.google.com/search/updates" target="_blank" rel="noopener">Google Search Central, Latest Google Search documentation updates</a> (entries of May 8, 2026 and June 15, 2026)</li>
+          <li><a href="https://searchengineland.com/microsoft-bing-copilot-use-schema-for-its-llms-453455" target="_blank" rel="noopener">Search Engine Land, Microsoft Bing/Copilot use schema for its LLMs</a> (March 20, 2025)</li>
+          <li><a href="https://almanac.httparchive.org/en/2024/structured-data" target="_blank" rel="noopener">HTTP Archive, Web Almanac 2024: Structured data</a> (November 11, 2024)</li>
+          <li><a href="https://schema.org/" target="_blank" rel="noopener">Schema.org home page</a> (adoption figure as of 2024; checked January 1, 2027)</li>
+          <li><a href="{{base}}pricing/">Cookies Encode, Plans and pricing</a> and the JSON-LD on cookiesencode.us (checked January 1, 2027)</li>
+        </ol>
+      </div>
+    </article>
+    <aside class="post-side">
+      <div class="post-side__card"><span class="post-side__t">In this article</span><ol><li><a href="#s0">What schema markup is</a></li><li><a href="#s1">Does it help in AI search?</a></li><li><a href="#s2">Which types to add first</a></li><li><a href="#s3">Organization schema</a></li><li><a href="#s4">Service schema</a></li><li><a href="#s5">BlogPosting schema</a></li><li><a href="#s6">FAQPage in 2027</a></li><li><a href="#s7">Our own site's schema</a></li><li><a href="#s8">Testing and upkeep</a></li></ol></div>
+      <div class="post-side__card post-side__card--dark"><span class="post-side__t">Related services</span><a class="post-side__link" href="{{base}}services/digital-growth/ai-seo-geo/">AI SEO &amp; GEO <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="post-side__link" href="{{base}}services/digital-growth/local-seo/">Local SEO <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--gold btn--sm" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation</a></div>
+    </aside>
+  </div>
+</section>
+<section class="section plate mist">
+  <div class="container faq">
+    <div class="faq__side">
+      <span class="label">Questions</span>
+      <h2>Questions people ask.</h2>
+      <p class="lead">Want the bigger picture first? Read <a href="{{base}}blog/generative-engine-optimization-geo/">GEO explained: how to get your business recommended by ChatGPT</a>.</p>
+      <div class="faq__card">
+        <span class="faq__card-icon"><svg aria-hidden="true"><use href="#i-handshake"/></svg></span>
+        <h3>Still have questions?</h3>
+        <p>Book a free consultation and get straight answers for your business.</p>
+        <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+<details open><summary><span>Does schema markup help you show up in ChatGPT or Google AI Overviews?</span><i aria-hidden="true"></i></summary><div class="answer">It helps machines read your facts correctly, but it does not earn citations on its own. Google says structured data is not required for its generative AI features, while Microsoft says schema helps its LLMs understand content. Treat it as a clarity layer on top of good pages.</div></details>
+<details><summary><span>Is there a special schema type for AI search?</span><i aria-hidden="true"></i></summary><div class="answer">No. Google says there is no special schema.org markup you need to add for its AI features. The useful types are the ordinary ones: Organization, Service, BlogPosting and FAQPage, linked together with one @id.</div></details>
+<details><summary><span>Should I still use FAQPage schema after Google dropped FAQ rich results?</span><i aria-hidden="true"></i></summary><div class="answer">Yes, if the questions and answers are printed on the page. Google stopped showing FAQ rich results on May 7, 2026, so you will not get the extra search listing. The markup still labels real questions and answers for any machine that reads it.</div></details>
+<details><summary><span>Is JSON-LD better than Microdata for schema markup?</span><i aria-hidden="true"></i></summary><div class="answer">For most small business sites, yes. JSON-LD sits in one script block, separate from your design, so it is easier to write, check and update. The 2024 Web Almanac found it on 41% of pages it studied.</div></details>
+<details><summary><span>Do I need an llms.txt file as well as schema?</span><i aria-hidden="true"></i></summary><div class="answer">Not for Google. Google says Google Search ignores llms.txt and similar AI text files, so they neither help nor harm you there. Some other tools may read one, so it is a cheap extra, not a replacement for schema.</div></details>
+<details><summary><span>Can schema markup hurt my site?</span><i aria-hidden="true"></i></summary><div class="answer">Correct markup that matches the page will not hurt. The risk is markup that says more than the page shows, such as reviews, prices or questions a visitor cannot see. That gives machines a false picture of your business, which is the opposite of what you want.</div></details>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container">
+    <div class="sec-head"><div><span class="label">Keep reading</span><h2>More on AI search.</h2></div></div>
+    <div class="post-grid"><a class="post-card reveal" href="{{base}}blog/get-cited-in-google-ai-overviews/"><span class="post-card__cat">AI SEO &amp; GEO</span><h3>How to get your pages cited in Google AI Overviews</h3><p>How Google picks AI Overview sources, what it says to ignore, a citation checklist and how to track it.</p><span class="post-card__meta">10 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d1" href="{{base}}blog/generative-engine-optimization-geo/"><span class="post-card__cat">AI SEO &amp; GEO</span><h3>GEO explained: how to get your business recommended by ChatGPT</h3><p>What generative engine optimization is and what actually works to get named in AI answers.</p><span class="post-card__meta">7 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a><a class="post-card reveal d2" href="{{base}}blog/claim-your-business-on-chatgpt/"><span class="post-card__cat">AI SEO &amp; GEO</span><h3>How to claim your business on ChatGPT</h3><p>A step-by-step Business Hub checklist: who can claim, how verification works and what it will not do.</p><span class="post-card__meta">9 min read <span class="post-card__go">Read <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span></a></div>
+  </div>
+</section>
+<section class="section cta-band plate">
+  {{bitfield:53:64:22}}
+  <div class="container cta-band__inner">
+    <div class="reveal">
+      <span class="label">Start here. Growth, encoded.</span>
+      <h2>Want AI tools to read your business correctly?</h2>
+      <p class="hero__text">Book a free consultation. We'll check your schema and how AI tools describe you today, then fix what matters first, on monthly plans from $999 a month.</p>
+    </div>
+    <div class="cta-band__side reveal d1">
+      <div class="cta-band__who"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="72" height="72" ><div><b>Nakul Chandra</b><span>Founder, 15+ years in AI, automation and product building</span></div></div>
+      <a class="btn btn--gold" href="https://zcal.co/cookiesencode/nakul" target="_blank" rel="noopener">Book a free consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
