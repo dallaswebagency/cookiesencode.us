@@ -20,7 +20,7 @@
   "lastmod": "2027-01-02"
  },
  "blog/": {
-  "hash": "009fdbb1b47dd6bfc81a03e5bf926f74",
+  "hash": "8c73390978414ad16530348895c1b0a8",
   "lastmod": "2027-01-02"
  },
  "blog/ai-agents-vs-automation/": {
@@ -45,6 +45,10 @@
  },
  "blog/claim-your-business-on-chatgpt/": {
   "hash": "ed2395d587135892366719205553a9db",
+  "lastmod": "2027-01-02"
+ },
+ "blog/connect-crm-to-chatgpt-or-claude/": {
+  "hash": "1f81aab901462e7309c0d93b74135d73",
   "lastmod": "2027-01-02"
  },
  "blog/custom-software-development-cost/": {
@@ -292,7 +296,7 @@
   "lastmod": "2027-01-02"
  },
  "services/custom-software/integrations/": {
-  "hash": "ca243785653d1fb89613944ea33a462e",
+  "hash": "c721a86eecae1c61bd876c13b503c70b",
   "lastmod": "2027-01-02"
  },
  "services/custom-software/mobile-apps/": {
