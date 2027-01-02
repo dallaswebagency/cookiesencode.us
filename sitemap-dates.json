@@ -1,382 +1,382 @@
 {
  "": {
-  "hash": "1156cb709e37285553384dbc2babdf11",
-  "lastmod": "2026-12-21"
+  "hash": "ec9dcef8a61881a6fc2d746f52753eed",
+  "lastmod": "2027-01-02"
  },
  "about/": {
-  "hash": "f69cfd397d6720c1e0c40c0f8a58bb9e",
-  "lastmod": "2026-12-21"
+  "hash": "272c85f8033c933c904d7ebd2c724a32",
+  "lastmod": "2027-01-02"
  },
  "agency-partners/": {
-  "hash": "1625566c59de058bb74d95ed79655731",
-  "lastmod": "2026-12-21"
+  "hash": "600a974d1be1e2dd50fe52ba43812bc1",
+  "lastmod": "2027-01-02"
  },
  "agency-partners/white-label-ai/": {
-  "hash": "922e7f1227c0f0710492dc76ca5f02b6",
-  "lastmod": "2026-12-27"
+  "hash": "06aca42c8e35398bed35d29a5ffbbcff",
+  "lastmod": "2027-01-02"
  },
  "ai-use-cases/": {
-  "hash": "3f362e3d4a16da8d130d0039df420cac",
-  "lastmod": "2026-12-21"
+  "hash": "dcfe519dd42435f885067e9d38713efc",
+  "lastmod": "2027-01-02"
  },
  "blog/": {
-  "hash": "ca8f4900b055531697325b6d7822962a",
-  "lastmod": "2027-01-01"
+  "hash": "009fdbb1b47dd6bfc81a03e5bf926f74",
+  "lastmod": "2027-01-02"
  },
  "blog/ai-agents-vs-automation/": {
-  "hash": "077bcf7c982db1b8acc3b45e2ecc56a8",
-  "lastmod": "2026-12-25"
+  "hash": "ac4b8ee924d36c6282b8334bfd7f4382",
+  "lastmod": "2027-01-02"
  },
  "blog/ai-automation-for-small-business/": {
-  "hash": "43891d3de07c4fec27755db95bb5ed11",
-  "lastmod": "2026-12-21"
+  "hash": "5e2b55f3623e91fed2eb38dfa86a1c56",
+  "lastmod": "2027-01-02"
  },
  "blog/ai-chatbot-cost-small-business/": {
-  "hash": "c65ae3b609340183d950bfc8a381172e",
-  "lastmod": "2026-12-21"
+  "hash": "c11fbaaf1867a9be13585a3968e7d0ac",
+  "lastmod": "2027-01-02"
  },
  "blog/ai-roadmap-for-small-business/": {
-  "hash": "12504d7d74b515cbe699a84ff91491cf",
-  "lastmod": "2026-12-31"
+  "hash": "ea2cb47643668889d0f62bb16254a148",
+  "lastmod": "2027-01-02"
  },
  "blog/ai-voice-agent-small-business/": {
-  "hash": "496ae237cd469033d708d11c4fa7a31d",
-  "lastmod": "2026-12-29"
+  "hash": "13eeaa46953abb2e857d532d6fc3bbf0",
+  "lastmod": "2027-01-02"
  },
  "blog/claim-your-business-on-chatgpt/": {
-  "hash": "0d13f289119047d394877607838407b5",
-  "lastmod": "2026-12-21"
+  "hash": "ed2395d587135892366719205553a9db",
+  "lastmod": "2027-01-02"
  },
  "blog/custom-software-development-cost/": {
-  "hash": "9e6dfe751df300fed3ae21a7f1c11a61",
-  "lastmod": "2026-12-22"
+  "hash": "2a571721ca4353b04876fd678cc906e6",
+  "lastmod": "2027-01-02"
  },
  "blog/dallas-web-agency-is-now-cookies-encode/": {
-  "hash": "1b181e5b4d69e711101f25de7177461b",
-  "lastmod": "2026-12-21"
+  "hash": "8af6a048a0fa0d63e1a88b1e64b8be24",
+  "lastmod": "2027-01-02"
  },
  "blog/dedicated-development-team-cost/": {
-  "hash": "a6282c81c8c4aa5fb4f0d2fa82160329",
-  "lastmod": "2026-12-30"
+  "hash": "ff8c1c18956520f93ef1d2b57769f4f4",
+  "lastmod": "2027-01-02"
  },
  "blog/generative-engine-optimization-geo/": {
-  "hash": "9dd16fa45b887a778a2c138ad6ce4528",
-  "lastmod": "2026-12-21"
+  "hash": "404bd836dbb5a7b522066320535bfe8d",
+  "lastmod": "2027-01-02"
  },
  "blog/get-cited-in-google-ai-overviews/": {
-  "hash": "b0c9063300c7478df0c296555ebacb9c",
-  "lastmod": "2026-12-23"
+  "hash": "3b85da7bf40ddc051d1810af746eade9",
+  "lastmod": "2027-01-02"
  },
  "blog/mcp-vs-api/": {
-  "hash": "4d36a5bf367ce4259759bda4df30f1ac",
-  "lastmod": "2026-12-28"
+  "hash": "858f472db319f19db7efc96a178e466b",
+  "lastmod": "2027-01-02"
  },
  "blog/mvp-development-cost/": {
-  "hash": "d000e470e2b33ee4055aafff5c87fa13",
-  "lastmod": "2026-12-24"
+  "hash": "678bc438b12509fbad65ac936a32ca41",
+  "lastmod": "2027-01-02"
  },
  "blog/n8n-vs-zapier-vs-make/": {
-  "hash": "a708dc35e39603b9812a3c6db21cd521",
-  "lastmod": "2026-12-21"
+  "hash": "716af02858c8cd498f6d01c4788c1b15",
+  "lastmod": "2027-01-02"
  },
  "blog/price-white-label-ai-services/": {
-  "hash": "a74f187e7ca382258a2323e4d0646deb",
-  "lastmod": "2026-12-27"
+  "hash": "00ee026d2bffe620b02e13f6545875db",
+  "lastmod": "2027-01-02"
  },
  "blog/schema-markup-for-ai-search/": {
-  "hash": "d94b18b7c9d2f855a0b3bcfe6b24e37e",
-  "lastmod": "2027-01-01"
+  "hash": "9b7ebedf821d2be7610eb7ca3490dadb",
+  "lastmod": "2027-01-02"
  },
  "blog/what-is-an-mcp-server/": {
-  "hash": "d60faa181bf44b14eb7cc6dbf19e0afd",
-  "lastmod": "2026-12-21"
+  "hash": "4be499cdbc88aaf19386de2f0704bee0",
+  "lastmod": "2027-01-02"
  },
  "blog/white-label-ai-for-agencies/": {
-  "hash": "0a8bcc15c27af360af1d1c5e27c33248",
-  "lastmod": "2026-12-21"
+  "hash": "b9c41a4d1840aaba2899bb6269721aaa",
+  "lastmod": "2027-01-02"
  },
  "blog/zapier-alternatives/": {
-  "hash": "a754c3cb42d8ca819dfb912997974247",
-  "lastmod": "2026-12-26"
+  "hash": "2ca9e0c6915204b06c57449cd13c22b5",
+  "lastmod": "2027-01-02"
  },
  "book-a-call/": {
-  "hash": "bb1037caf49faa15495bd1cc3fa8a6ea",
-  "lastmod": "2026-12-21"
+  "hash": "613d758b118ec80c961f10c7a5264440",
+  "lastmod": "2027-01-02"
  },
  "careers/": {
-  "hash": "929a35eff7df2a7b0d2159cc13b4ae31",
-  "lastmod": "2026-12-21"
+  "hash": "bc49df8a683a3db110042676d70c31bc",
+  "lastmod": "2027-01-02"
  },
  "case-studies/": {
-  "hash": "61a1d0eccb6e8c2d70c0726194fa46bb",
-  "lastmod": "2026-12-27"
+  "hash": "7cc96e00d2a4d5b4b68e7fd5da5a2f72",
+  "lastmod": "2027-01-02"
  },
  "case-studies/cleaning-booking-platform/": {
-  "hash": "479daed12a86625b6e983d25a3862fa2",
-  "lastmod": "2026-12-29"
+  "hash": "02936f9ee7b4b71ac15835e46a9e0944",
+  "lastmod": "2027-01-02"
  },
  "cleaning-cancellation-policy/": {
-  "hash": "2ce5bc73cf5c4b11b5a121524913e864",
-  "lastmod": "2026-12-30"
+  "hash": "248a16d12127bc78cf1e963ed0441c23",
+  "lastmod": "2027-01-02"
  },
  "cleaning-cancellation-policy/calgary/": {
-  "hash": "dc1858771ad2467fa1859169d32c8cef",
-  "lastmod": "2026-12-30"
+  "hash": "a9a932912cabb47b564efa29bcba37dd",
+  "lastmod": "2027-01-02"
  },
  "cleaning-cancellation-policy/dallas/": {
-  "hash": "5418b752b80ecf39efa506bf82cfbea4",
-  "lastmod": "2026-12-30"
+  "hash": "894312dc78984ece56b94377ec644d8a",
+  "lastmod": "2027-01-02"
  },
  "cleaning-cancellation-policy/new-jersey/": {
-  "hash": "6480184e11bb5bda12ade46eb5c71f80",
-  "lastmod": "2026-12-30"
+  "hash": "7b9520f24203b3e04900f8dc2399f568",
+  "lastmod": "2027-01-02"
  },
  "cleaning-cancellation-policy/philadelphia/": {
-  "hash": "56e5448404375bd80fea13cf655826c1",
-  "lastmod": "2026-12-30"
+  "hash": "4d4520e83950d39475e3c122b68c7142",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-hiring/": {
-  "hash": "518d9f6443e5376e3f45a6c06851045a",
-  "lastmod": "2026-12-30"
+  "hash": "392a27f0d0a7ef37b49286e20d4c4401",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-hiring/calgary/": {
-  "hash": "410220beb9933963e397fa4c213c63e2",
-  "lastmod": "2026-12-30"
+  "hash": "86907081defd60ad38064e583ae40abd",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-hiring/dallas/": {
-  "hash": "ea87b92817a0ba097569c996ff7a845d",
-  "lastmod": "2026-12-30"
+  "hash": "25fa10e4370ba5825c801f57ed2dce80",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-hiring/new-jersey/": {
-  "hash": "10c144f1d6d02d375ec4c473a73c06f0",
-  "lastmod": "2026-12-30"
+  "hash": "d061fc51843120bf76ca134f8be038f0",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-hiring/philadelphia/": {
-  "hash": "d876966c38bb7f2401c54de0bf35118c",
-  "lastmod": "2026-12-30"
+  "hash": "befd792fedfb5c869a1e2bf7858c9ed3",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/": {
-  "hash": "01bcdd294e229a6b31a358fd9902fdcf",
-  "lastmod": "2026-12-30"
+  "hash": "5b4408ed2813d5900fcd1293278e0669",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/calgary/": {
-  "hash": "3348b49d659658f686cc36b716bcf529",
-  "lastmod": "2026-12-30"
+  "hash": "a5e6e5d341e0848d7bd9fb7c9363b5d2",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/dallas/": {
-  "hash": "1819e09648757fdd9e6aca2216b6604d",
-  "lastmod": "2026-12-30"
+  "hash": "dacb22be897f4fd2b0f75c3face02ff4",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/greater-philadelphia/": {
-  "hash": "02d55e55247f545f75cfd0cc53de1e18",
-  "lastmod": "2026-12-30"
+  "hash": "bffd468ab14da82bd21170a46065755c",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/new-jersey/": {
-  "hash": "41e70657f51953f251c2d503059aa698",
-  "lastmod": "2026-12-30"
+  "hash": "a7d4bbec1e207bfe6dc5b41cfdae0e6a",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-marketing/south-jersey/": {
-  "hash": "0c8cfc1f0181dfddb44118f1fe19463c",
-  "lastmod": "2026-12-30"
+  "hash": "a33d48235c86712307ea8622ef0607eb",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-phone-script/": {
-  "hash": "4c8b5efe2ea55da4c006c87fc5c246c7",
-  "lastmod": "2026-12-30"
+  "hash": "26db2887ce9595090b72479a46a83e77",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-phone-script/calgary/": {
-  "hash": "fd72a70801e32307ec1b4ff34ad8d477",
-  "lastmod": "2026-12-30"
+  "hash": "dd662ba0d24b8907580761c918c88de6",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-phone-script/dallas/": {
-  "hash": "45809327a01ab94307279e6b5cab743f",
-  "lastmod": "2026-12-30"
+  "hash": "c7bce580b9429d7e6a3ad0373a8af598",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-phone-script/new-jersey/": {
-  "hash": "2f9381ada4fd30dfaac88794b0fa8035",
-  "lastmod": "2026-12-30"
+  "hash": "43bd3c4136f7ec401227d964a596a592",
+  "lastmod": "2027-01-02"
  },
  "cleaning-company-phone-script/philadelphia/": {
-  "hash": "0d447cd59383a3ba9cc1bb4c1c9629bc",
-  "lastmod": "2026-12-30"
+  "hash": "0d1f1d67a342d6b2c0ffb196fd2c17a8",
+  "lastmod": "2027-01-02"
  },
  "contact/": {
-  "hash": "8af7f7a9ba28a310e1e3390023f87107",
-  "lastmod": "2026-12-29"
+  "hash": "4aa645c8b154f3ee35e22850a19a0ffe",
+  "lastmod": "2027-01-02"
  },
  "faqs/": {
-  "hash": "0ea6fe4f228d31ebefc021c95d4fae43",
-  "lastmod": "2026-12-21"
+  "hash": "1e2e7cb38bd2efbae24b2f372dcd7224",
+  "lastmod": "2027-01-02"
  },
  "hire-a-team/": {
-  "hash": "13008d1d2d1775f7605e165917360348",
-  "lastmod": "2026-12-30"
+  "hash": "d21463222416787e7b7b30210dac21b6",
+  "lastmod": "2027-01-02"
  },
  "how-we-work/": {
-  "hash": "a554fb17519356e96e587680577c65fc",
+  "hash": "70f5a7ae3ac107b58cdd21380f2fc9b5",
   "lastmod": "2027-01-02"
  },
  "pricing/": {
-  "hash": "afaa03423c0b1a5e818ba12a8ce8403c",
-  "lastmod": "2026-12-21"
+  "hash": "755b4515f5e36ab181ed77e5ec1c4566",
+  "lastmod": "2027-01-02"
  },
  "privacy-policy/": {
-  "hash": "3f694e2bf42e837d013016979b80305b",
-  "lastmod": "2026-12-21"
+  "hash": "eef92181039a6c4abf97e4b089ef7db0",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/": {
-  "hash": "fdb6eddf4b96d80797fe3b70cca42f13",
-  "lastmod": "2026-12-30"
+  "hash": "df2e81a0861780b7d62999ccc31de302",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/calgary/": {
-  "hash": "92800dcba918f31237dbf37aa4a0143d",
-  "lastmod": "2026-12-30"
+  "hash": "b1d1644e39b01ccd1f84aa5c6c1c33a8",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/dallas/": {
-  "hash": "74fe77a449eb1f37568e903ca717dc15",
-  "lastmod": "2026-12-30"
+  "hash": "32f7fe531ea5cb0c01a187d18dc3f25a",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/greater-philadelphia/": {
-  "hash": "7d2669e13a2d7de5c757e021d26a48d4",
-  "lastmod": "2026-12-30"
+  "hash": "21f7fa7a96e173f2d061eab85aa7171c",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/new-jersey/": {
-  "hash": "9a1b7b76a886687860be44316e9691ff",
-  "lastmod": "2026-12-30"
+  "hash": "44aa94c8a06a13f26a3b7dad09199ec3",
+  "lastmod": "2027-01-02"
  },
  "roofing-company-marketing/south-jersey/": {
-  "hash": "575323f50449a56fdbdc7904d7728a9f",
-  "lastmod": "2026-12-30"
+  "hash": "52e2158977ad119482a48531cf56ee3a",
+  "lastmod": "2027-01-02"
  },
  "roofing-leads/": {
-  "hash": "ce9fc1900b6f63b9bc9749e9b052c039",
-  "lastmod": "2026-12-30"
+  "hash": "e6895ffc68d7d8ce94e6ce6cd5e258ad",
+  "lastmod": "2027-01-02"
  },
  "roofing-seo/": {
-  "hash": "133c111bc5c60a4b061cc901aa5e4cb4",
-  "lastmod": "2026-12-30"
+  "hash": "56c438df897d4f775615fb3382a28111",
+  "lastmod": "2027-01-02"
  },
  "roofing-website-design/": {
-  "hash": "7dfe5d055c9c198dbdaecb1ed153bbc1",
-  "lastmod": "2026-12-30"
+  "hash": "47592cd07999941f89151e6a9670ee9f",
+  "lastmod": "2027-01-02"
  },
  "services/": {
-  "hash": "5de96b35f460bbd54e2db5fbc393c55a",
-  "lastmod": "2026-12-21"
+  "hash": "bda6ccfe10731e01cdd1590206579f3a",
+  "lastmod": "2027-01-02"
  },
  "services/ai-agents-workflows/": {
-  "hash": "617576e52d08197c87882409339341e8",
-  "lastmod": "2026-12-25"
+  "hash": "82d4f8a4323478a07202648c9e49e4ac",
+  "lastmod": "2027-01-02"
  },
  "services/ai-automation/": {
-  "hash": "043a5a2b18e3fd3076ef23bd4e63ac79",
-  "lastmod": "2026-12-21"
+  "hash": "dc68ea20595f5e999e2ae289be6f88c0",
+  "lastmod": "2027-01-02"
  },
  "services/ai-automation/chatbots/": {
-  "hash": "b6974d372e1b248d982931b235ab1036",
-  "lastmod": "2026-12-29"
+  "hash": "44595c8a6bfd8129a5f35e9d9472baca",
+  "lastmod": "2027-01-02"
  },
  "services/ai-automation/mcp-servers/": {
-  "hash": "7ea9182f366d3008809e18dbc2d5b263",
-  "lastmod": "2026-12-28"
+  "hash": "0692577cc3415e2b5fcf472f696359df",
+  "lastmod": "2027-01-02"
  },
  "services/ai-products-mvps/": {
-  "hash": "32954d2410de2906cf75954736272c6c",
-  "lastmod": "2026-12-21"
+  "hash": "e59635d71720751de72942a4f2959c51",
+  "lastmod": "2027-01-02"
  },
  "services/automations/": {
-  "hash": "3e93430e2e7c253cb19f563809e8339a",
-  "lastmod": "2026-12-26"
+  "hash": "5cf03fc127b6a243327f8599d49103c2",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/": {
-  "hash": "9df27af79e78c157b5c38d2257475c19",
-  "lastmod": "2026-12-22"
+  "hash": "d31a16eb235ae956b608f19d4321b9c5",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/integrations/": {
-  "hash": "e1c3092027e8b8f7f2f5d3f1bf95769a",
-  "lastmod": "2026-12-21"
+  "hash": "ca243785653d1fb89613944ea33a462e",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/mobile-apps/": {
-  "hash": "52663b2b9527daa339f28dd6f30f419d",
-  "lastmod": "2026-12-21"
+  "hash": "4e6c6db81b785c4fff4ea5f4a97c14e6",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/saas-mvp/": {
-  "hash": "8294d2720ab79d40281e961b5c4e8c66",
-  "lastmod": "2026-12-27"
+  "hash": "79cbbd707f176db53f69da410891c0a8",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/web-apps/": {
-  "hash": "7eca792262ab8803d305fee22e71f9d8",
-  "lastmod": "2026-12-27"
+  "hash": "7a661efe608bc80ed18b42c8e17b2c89",
+  "lastmod": "2027-01-02"
  },
  "services/custom-software/wordpress-shopify/": {
-  "hash": "7375b62099eb8546eafb8fbcf4399333",
-  "lastmod": "2026-12-21"
+  "hash": "ad2ca57f13fe1e949ba67756ea3dd2fa",
+  "lastmod": "2027-01-02"
  },
  "services/digital-growth/": {
-  "hash": "543a6232d6310b8b43c64d0b582bb5df",
-  "lastmod": "2026-12-21"
+  "hash": "58b4576e82327e9d928a9d4a70dbf40a",
+  "lastmod": "2027-01-02"
  },
  "services/digital-growth/ai-seo-geo/": {
-  "hash": "b19cc8908067ef1a0137e86f71ea893d",
-  "lastmod": "2027-01-01"
+  "hash": "d3f2b5e287417bae4787ce9a549e98e9",
+  "lastmod": "2027-01-02"
  },
  "services/digital-growth/conversion/": {
-  "hash": "4ba6e3b63e5adeca2300aabdb151d5a6",
-  "lastmod": "2026-12-21"
+  "hash": "711fc470faaebd9abf2374557ab1b9fa",
+  "lastmod": "2027-01-02"
  },
  "services/digital-growth/local-seo/": {
-  "hash": "c929eb2fd13b2dea7453b351d9052da8",
-  "lastmod": "2026-12-29"
+  "hash": "db0958b1279a00d5d5cc4d5cbf2080a9",
+  "lastmod": "2027-01-02"
  },
  "services/digital-growth/paid-ads/": {
-  "hash": "9a243187ac249f7b829bc1a6a04f18dc",
-  "lastmod": "2026-12-21"
+  "hash": "46065fc76050ea0ef97f4a5c1b302f55",
+  "lastmod": "2027-01-02"
  },
  "services/support-consulting/": {
-  "hash": "27dc21fb1b3b9399b5f459bee5334414",
-  "lastmod": "2026-12-21"
+  "hash": "37c3aed3ca58480d6187e8d103170cce",
+  "lastmod": "2027-01-02"
  },
  "terms/": {
-  "hash": "ac31c5fdda9d106cfe7159a5b703ac6b",
-  "lastmod": "2026-12-21"
+  "hash": "9986bbc02af287dfbf8ba91dad51003b",
+  "lastmod": "2027-01-02"
  },
  "testimonials/": {
-  "hash": "9885f0304aa9d32ccac5f063fbc40551",
-  "lastmod": "2026-12-21"
+  "hash": "b4098fe4b287d177ef311829a4b92380",
+  "lastmod": "2027-01-02"
  },
  "tree-service-leads/": {
-  "hash": "01e4e440f8aa7404f02348a5034820b6",
-  "lastmod": "2026-12-30"
+  "hash": "71264a2c92af8149a28db325d1466ecb",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/": {
-  "hash": "40351f408e842fbd002efaf406704307",
-  "lastmod": "2026-12-30"
+  "hash": "ed5501cdbc1587ac29ebaf251fea344d",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/calgary/": {
-  "hash": "88cceeabfec7a1f9cb97f1d090f9a3f7",
-  "lastmod": "2026-12-30"
+  "hash": "c4e30514c3eec9adfa40c85d02adfc4b",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/dallas/": {
-  "hash": "419b69de22f2a37b7e45b32b1b495ebb",
-  "lastmod": "2026-12-30"
+  "hash": "c6213333da3be8c51882085023497beb",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/greater-philadelphia/": {
-  "hash": "6f7a973ddb6972b5620ebc820af8708a",
-  "lastmod": "2026-12-30"
+  "hash": "0dff5fe43ddcf15c68e44cf5c593ee1d",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/new-jersey/": {
-  "hash": "79f5df99c15d6f8bd2b37dfc1bfeb409",
-  "lastmod": "2026-12-30"
+  "hash": "c38e06d166733c5611ff8a7459a3f334",
+  "lastmod": "2027-01-02"
  },
  "tree-service-marketing/south-jersey/": {
-  "hash": "3534e091752f3850673eaf840cc53cc8",
-  "lastmod": "2026-12-30"
+  "hash": "cb3c7e2a57bd0b2e8344e187ea333b5d",
+  "lastmod": "2027-01-02"
  },
  "tree-service-seo/": {
-  "hash": "5b5d99cac39ba41ee43843e0c42ad664",
-  "lastmod": "2026-12-30"
+  "hash": "1891102236eaddeb5b7f09db8cebcdd4",
+  "lastmod": "2027-01-02"
  },
  "tree-service-website-design/": {
-  "hash": "72a3ebbe1ed21049ac9b253722d01054",
-  "lastmod": "2026-12-30"
+  "hash": "760e4a6b5587aa0e69a5bed64d8b8910",
+  "lastmod": "2027-01-02"
  }
 }
